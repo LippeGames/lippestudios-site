@@ -30,7 +30,7 @@ function pickLang() {
 }
 
 function apply(code) {
-  return getJSON(BASE + "lang/" + code + ".json?v=20261204f").then(function (t) {
+  return getJSON(BASE + "lang/" + code + ".json?v=20261204h").then(function (t) {
     var nodes = document.querySelectorAll("[data-i18n]");
     for (var i = 0; i < nodes.length; i++) {
       var v = t[nodes[i].getAttribute("data-i18n")];
@@ -187,7 +187,7 @@ guards[0].addEventListener("focus", function () { lastInside().focus(); });
 guards[1].addEventListener("focus", function () { modal.querySelector(".vmodal-close").focus(); });
 }
 
-getJSON(BASE + "lang/index.json?v=20261204f").then(function (idx) {
+getJSON(BASE + "lang/index.json?v=20261204h").then(function (idx) {
   select.innerHTML = "";
   idx.languages.forEach(function (l) {
     codes.push(l.code);
@@ -222,13 +222,19 @@ if (joinForm) {
   // O canal só aparece (e só é obrigatório) para streamer/creator. Campo escondido não pode ser
   // obrigatório: o navegador travaria o envio sem mostrar onde.
   // Começo fixo do endereço de cada plataforma: a pessoa só digita o nome do canal.
-  var PREFIXOS = { twitch: "twitch.tv/", youtube: "youtube.com/@", outra: "" };
+  var PREFIXOS = { twitch: "twitch.tv/", youtube: "youtube.com/@", tiktok: "tiktok.com/@", outra: "" };
   var redeSel = joinForm.elements.rede, prefixo = joinForm.querySelector(".join-prefixo");
+  // Tela estreita (menos de 380px): mostra só o "@" do YouTube e do TikTok, para sobrar espaço de digitar.
+  // O que vai para o formulário continua com o endereço completo (canalCompleto usa PREFIXOS).
+  var CURTOS = { youtube: "@", tiktok: "@" };
+  var estreita = window.matchMedia("(max-width: 379.98px)");
   var syncRede = function () {
-    prefixo.textContent = PREFIXOS[redeSel.value] || "";
+    var r = redeSel.value;
+    prefixo.textContent = (estreita.matches && CURTOS[r]) || PREFIXOS[r] || "";
     joinForm.elements.canal.placeholder = redeSel.value === "outra" ? "https://…" : "";
   };
   redeSel.addEventListener("change", syncRede);
+  if (estreita.addEventListener) estreita.addEventListener("change", syncRede);
   var syncCanal = function () {
     var streamer = tipoSel.value === "streamer";
     canalBox.style.display = streamer ? "" : "none";

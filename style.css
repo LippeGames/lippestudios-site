@@ -26,8 +26,8 @@ a{color:var(--accent)}
   border-radius:8px;padding:4px 8px;font:600 13px/1.4 system-ui,sans-serif;cursor:pointer;max-width:130px}
 
 .hero{height:min(62vh,56.25vw);min-height:360px;display:flex;align-items:flex-end;justify-content:center;
-  padding:0 16px 28px;background:url("img/hero.jpg?v=20261204f") center/cover;
-  background-image:image-set(url("img/hero.webp?v=20261204f") type("image/webp"),url("img/hero.jpg?v=20261204f") type("image/jpeg"))}
+  padding:0 16px 28px;background:url("img/hero.jpg?v=20261204h") center/cover;
+  background-image:image-set(url("img/hero.webp?v=20261204h") type("image/webp"),url("img/hero.jpg?v=20261204h") type("image/jpeg"))}
 .hero-card{background:rgba(255,255,255,.9);color:#14213d;backdrop-filter:blur(6px);
   border-radius:20px;padding:18px 28px;text-align:center;max-width:520px;
   box-shadow:0 14px 40px rgba(8,25,60,.3)}
@@ -195,8 +195,8 @@ body.no-scroll{overflow:hidden}
 @media (max-width:899.98px){
   .hero{display:block;height:auto;min-height:0;padding:0 0 8px;background:none}
   .hero::before{content:"";display:block;aspect-ratio:4/3;max-height:62vh;width:100%;
-    background:url("img/hero.jpg?v=20261204f") center/cover;
-    background-image:image-set(url("img/hero.webp?v=20261204f") type("image/webp"),url("img/hero.jpg?v=20261204f") type("image/jpeg"))}
+    background:url("img/hero.jpg?v=20261204h") center/cover;
+    background-image:image-set(url("img/hero.webp?v=20261204h") type("image/webp"),url("img/hero.jpg?v=20261204h") type("image/jpeg"))}
   .hero-card{position:relative;margin:-26px auto 0;width:calc(100% - 32px);padding:16px 18px}
   .hero p{font-size:16px}
   #games{padding-top:32px}
@@ -233,18 +233,20 @@ body.no-scroll{overflow:hidden}
 .join-form label{display:grid;gap:4px;font-size:14px;font-weight:600}
 .join-form select,.join-form input{font:inherit;font-size:15px;padding:9px 10px;border:1px solid var(--line);
   border-radius:10px;background:var(--bg);color:var(--text);width:100%}
-/* canal: escolhe a plataforma; Twitch e YouTube já trazem o começo do endereço fixo (pedido dele, 04/12) */
+/* canal: escolhe a plataforma (Twitch, YouTube, TikTok ou Outra); as três primeiras já trazem o começo do endereço fixo */
 .join-form .join-channel{display:grid;gap:4px;font-size:14px;font-weight:600}
-.join-canal{display:grid;grid-template-columns:auto 1fr;gap:8px}
-.join-canal select{width:auto}
-.join-canal-campo{display:flex;align-items:center;border:1px solid var(--line);border-radius:10px;background:var(--bg);
+/* tudo numa linha só, como um campo único: [plataforma ▾ | twitch.tv/ nome] (pedido dele, 04/12) */
+.join-canal{display:flex;align-items:stretch;border:1px solid var(--line);border-radius:10px;background:var(--bg);
   direction:ltr;min-width:0}
-.join-canal-campo:focus-within{outline:2px solid var(--accent,#5b8cff);outline-offset:1px}
+.join-canal:focus-within{outline:2px solid var(--accent,#5b8cff);outline-offset:1px}
+.join-form .join-canal select{width:auto;flex:none;border:0;border-right:1px solid var(--line);border-radius:10px 0 0 10px;
+  background:var(--bg);padding-inline:10px 6px;outline:0;cursor:pointer}
+.join-canal-campo{display:flex;align-items:center;flex:1;min-width:0}
 .join-form .join-prefixo{display:block;padding:0 0 0 10px;color:var(--muted);font-size:15px;white-space:nowrap;cursor:text}
 .join-form .join-prefixo:empty{display:none}
 .join-form .join-prefixo:empty + input{padding-inline-start:10px}
-.join-form .join-canal-campo input{border:0;background:transparent;padding-inline-start:2px;min-width:0;outline:0}
-@media (max-width:420px){ .join-canal{grid-template-columns:1fr} .join-canal select{width:100%} }
+.join-form .join-canal-campo input{border:0;background:transparent;padding-inline-start:1px;min-width:0;width:100%;outline:0}
+@media (max-width:379.98px){ .join-form .join-prefixo,.join-form .join-canal input,.join-form .join-canal select{font-size:14px} }
 .join-form .btn{justify-self:start;border:0;cursor:pointer;font:inherit;font-weight:700}
 .join-form .btn[aria-disabled="true"]{opacity:.6;cursor:progress}
 .join .join-fallback{margin:12px 0 0;font-size:14px}
