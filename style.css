@@ -1,11 +1,11 @@
 :root{
   --bg:#f6faff; --card:#ffffff; --text:#14213d; --muted:#4d5d7a;
   --accent:#1f5bd8; --accent-ink:#ffffff; --line:#dbe6f7; --gold:#f2b61c;
-  --live:#168a4a; --soon:#9a6a00;
+  --live:#168a4a; --soon:#9a6a00; --chip:#c9d8f2;
 }
 @media (prefers-color-scheme:dark){
   :root{ --bg:#0b1426; --card:#13203a; --text:#eaf1ff; --muted:#a9b8d6;
-    --accent:#5b8dff; --accent-ink:#071126; --line:#243556; --live:#4fd18b; --soon:#f2c14e; }
+    --accent:#5b8dff; --accent-ink:#071126; --line:#243556; --live:#4fd18b; --soon:#f2c14e; --chip:#243556; }
 }
 *{box-sizing:border-box}
 html{scroll-behavior:smooth;scroll-padding-top:57px}
@@ -59,7 +59,7 @@ h2{font-size:clamp(26px,4vw,36px);margin:0 0 24px;letter-spacing:-.3px}
 .tag.live{color:var(--live)} .tag.soon{color:var(--soon)}
 /* etiquetas rápidas de jogadores/modo (03/12) */
 .chips{display:flex;flex-wrap:wrap;gap:6px;margin:-2px 0 0;padding:0;list-style:none}
-.chips li{font-size:12.5px;font-weight:600;padding:3px 9px;border-radius:8px;background:var(--line);color:var(--text)}
+.chips li{font-size:12.5px;font-weight:600;padding:3px 9px;border-radius:8px;background:var(--chip);color:var(--text)}
 
 .about{background:var(--card);border-block:1px solid var(--line)}
 .about p{color:var(--muted);font-size:18px}
