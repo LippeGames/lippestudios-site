@@ -112,13 +112,16 @@ body.no-scroll{overflow:hidden}
 .wrap.screen{padding-bottom:24px}
 @media (min-width:900px) and (min-height:560px){
   :root{--nav:57px}
-  html{scroll-snap-type:y mandatory}
+  html{scroll-snap-type:y proximity}
   .hero{height:calc(100vh - var(--nav));min-height:0;scroll-snap-align:start}
   .screen{min-height:calc(100vh - var(--nav));scroll-snap-align:start;
     display:flex;flex-direction:column;justify-content:center}
   .wrap.screen{padding-top:40px;padding-bottom:40px;text-align:center}
   .screen + .screen.wrap{border-top:0}
-  .wrap.screen .grid{grid-template-columns:repeat(auto-fit,minmax(260px,320px));justify-content:center;text-align:start}
+  /* cartões centralizados numa linha (cabem 4 em telas largas); o que não couber desce para o meio */
+  .wrap.screen{max-width:1420px}
+  .wrap.screen .grid{display:flex;flex-wrap:wrap;justify-content:center;text-align:start}
+  .wrap.screen .grid .card{width:320px}
   .about.screen .wrap{padding-top:24px;padding-bottom:24px}
   .about.screen h2{margin-bottom:12px}
   .about.screen h3{margin:18px 0 2px}
@@ -134,3 +137,32 @@ body.no-scroll{overflow:hidden}
 .about-games{margin:12px 0 0;padding-inline-start:22px;color:var(--muted);font-size:18px}
 .about-games li{margin:6px 0}
 .about-games strong{color:var(--text)}
+
+/* Página de imprensa (press/) */
+.press h1{font-size:clamp(30px,5vw,44px);margin:0 0 10px}
+.press section{margin-top:44px}
+.press-intro{color:var(--muted);font-size:18px;max-width:760px}
+.facts{display:grid;grid-template-columns:max-content 1fr;gap:6px 20px;margin:0}
+.facts dt{font-weight:700}
+.facts dd{margin:0;color:var(--muted)}
+.logos{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:20px}
+.logo-box{margin:0;border:1px solid var(--line);border-radius:16px;padding:18px;text-align:center}
+.logo-box img{height:160px;width:auto;margin:0 auto 12px;object-fit:contain}
+.logo-box.light{background:#fff;color:#14213d}
+.logo-box.dark{background:#0b1426;color:#eaf1ff}
+.logo-box.dark a{color:#8fb1ff}
+.logo-box.light a{color:#1f5bd8}
+.logo-box figcaption{font-size:14.5px}
+.press-game{display:grid;grid-template-columns:minmax(0,340px) 1fr;gap:12px 24px;align-items:start;
+  background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px;margin-bottom:24px}
+.press-game .keyart{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:12px}
+.press-game h3{margin:8px 0 6px;font-size:24px}
+.press-game p{margin:0 0 8px;color:var(--muted)}
+.press-links a{font-weight:600}
+.shots-title{grid-column:1/-1;margin:6px 0 0!important;font-size:14px}
+.shots{grid-column:1/-1;display:flex;gap:12px;flex-wrap:wrap}
+.shots img{height:180px;width:auto;border-radius:10px;border:1px solid var(--line)}
+@media (max-width:700px){
+  .press-game{grid-template-columns:1fr}
+  .shots img{height:140px}
+}

@@ -1,3 +1,5 @@
+# DESATUALIZADO (03/12/2026): os lang/*.json mudaram depois deste script. NÃO rodar
+# (apagaria textos novos). Para acrescentar textos, use ferramentas/acrescentar_textos.py.
 # Gera os arquivos lang/*.json do site. Para mudar um texto: editar aqui e rodar de novo
 # (python ferramentas/gerar_idiomas.py), ou editar direto o lang/<idioma>.json.
 import json, os, sys

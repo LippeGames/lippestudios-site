@@ -4,6 +4,8 @@
 var RTL = { ar: true, he: true, fa: true, ur: true };
 var select = document.getElementById("lang");
 var codes = [];
+// Pasta do site (onde está este script), para a página /press/ achar lang/ também.
+var BASE = (document.currentScript && document.currentScript.src) ? new URL(".", document.currentScript.src).href : "";
 
 function getJSON(path) {
   return fetch(path).then(function (r) {
@@ -28,11 +30,17 @@ function pickLang() {
 }
 
 function apply(code) {
-  return getJSON("lang/" + code + ".json").then(function (t) {
+  return getJSON(BASE + "lang/" + code + ".json").then(function (t) {
     var nodes = document.querySelectorAll("[data-i18n]");
     for (var i = 0; i < nodes.length; i++) {
       var v = t[nodes[i].getAttribute("data-i18n")];
       if (v) nodes[i].textContent = v;
+    }
+    // textos que só o leitor de tela ouve (botões do vídeo, seletor de idioma)
+    var aria = document.querySelectorAll("[data-i18n-aria]");
+    for (var j = 0; j < aria.length; j++) {
+      var a = t[aria[j].getAttribute("data-i18n-aria")];
+      if (a) aria[j].setAttribute("aria-label", a);
     }
     document.documentElement.lang = code === "pt" ? "pt-BR" : code === "zh" ? "zh-Hans" : code;
     document.documentElement.dir = RTL[code] ? "rtl" : "ltr";
@@ -47,6 +55,7 @@ function apply(code) {
 // pelos vídeos do mesmo jogo e, quando um acaba, o próximo começa sozinho.
 // Vídeo novo entra na playlist do jogo no YouTube e aparece aqui sem mexer no site.
 var modal = document.getElementById("video-modal");
+if (modal) {
 var frame = modal.querySelector(".vmodal-frame");
 var lastBtn = null;
 var player = null;
@@ -152,7 +161,18 @@ document.addEventListener("keydown", function (e) {
   if (e.key === "ArrowLeft") stepVideo(-1);
 });
 
-getJSON("lang/index.json").then(function (idx) {
+// Tab não sai da janela do vídeo: as duas "guardas" invisíveis nas pontas
+// devolvem o foco para dentro (vale também quando o foco está no player).
+var guards = modal.querySelectorAll(".vmodal-guard");
+function lastInside() {
+  // a última coisa da janela é o player; sem ele, o botão de fechar
+  return frame.querySelector("iframe") || modal.querySelector(".vmodal-close");
+}
+guards[0].addEventListener("focus", function () { lastInside().focus(); });
+guards[1].addEventListener("focus", function () { modal.querySelector(".vmodal-close").focus(); });
+}
+
+getJSON(BASE + "lang/index.json").then(function (idx) {
   select.innerHTML = "";
   idx.languages.forEach(function (l) {
     codes.push(l.code);
