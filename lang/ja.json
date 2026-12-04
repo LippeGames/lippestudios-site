@@ -2,7 +2,7 @@
  "nav_games": "ゲーム",
  "nav_about": "私たちについて",
  "nav_contact": "お問い合わせ",
- "hero_sub": "みんなで遊ぶためのインディーゲーム。",
+ "hero_sub": "スマホとPC向けのインディーゲームスタジオ。友だちと遊べるゲームを作っています。",
  "hero_cta": "ゲームを見る",
  "pub_title": "公開中",
  "dev_title": "開発中",
@@ -67,5 +67,15 @@
  "press_screens": "スクリーンショット(クリックで原寸表示)",
  "press_keyart": "キーアート",
  "press_back": "サイトに戻る",
- "bonkatraz_tag": "開発中 · PC (Steam)"
+ "bonkatraz_tag": "開発中 · PC (Steam)",
+ "chip_solo": "シングルプレイ",
+ "chip_rooms10": "オンラインルーム · 最大10人",
+ "chip_online20": "オンライン · 最大20人",
+ "chip_bots_offline": "オフラインはボット戦",
+ "chip_coop8": "協力プレイ · 最大8人",
+ "chip_online": "フレンドとオンライン",
+ "chip_vsbots": "ボット相手のキャンペーン",
+ "chip_4v4": "オンライン4対4",
+ "chip_online_friend": "フレンドと2人でオンライン",
+ "chip_fighters8": "ファイター8人"
 }

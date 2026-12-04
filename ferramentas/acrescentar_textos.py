@@ -11,6 +11,62 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 LANGS = ["en", "pt", "es", "fr", "de", "ru", "tr", "id", "vi", "hi", "ar", "ja", "ko", "zh"]
 
 NOVOS = {
+    # 03/12 (pedido do Antigravity aprovado pelo Philippe): frase do topo mais clara
+    # e etiquetas de jogadores/modo nos cartões, conferidas no Docs/GDD.md de cada jogo.
+    "hero_sub": ["Independent studio of mobile and PC games, made to be played with friends.",
+                 "Estúdio independente de jogos para celular e PC, feitos para jogar com os amigos.",
+                 "Estudio independiente de juegos para móvil y PC, hechos para jugar con amigos.",
+                 "Studio indépendant de jeux mobiles et PC, faits pour jouer entre amis.",
+                 "Unabhängiges Studio für Handy- und PC-Spiele, gemacht zum Spielen mit Freunden.",
+                 "Независимая студия игр для телефона и ПК — чтобы играть с друзьями.",
+                 "Mobil ve PC için, arkadaşlarla oynanacak oyunlar yapan bağımsız stüdyo.",
+                 "Studio independen game ponsel dan PC, dibuat untuk dimainkan bersama teman.",
+                 "Studio độc lập làm game cho di động và PC, để chơi cùng bạn bè.",
+                 "मोबाइल और PC गेम्स का स्वतंत्र स्टूडियो, दोस्तों के साथ खेलने के लिए।",
+                 "استوديو مستقل لألعاب الجوال والحاسوب، صُنعت للعب مع الأصدقاء.",
+                 "スマホとPC向けのインディーゲームスタジオ。友だちと遊べるゲームを作っています。",
+                 "모바일과 PC 게임을 만드는 인디 스튜디오. 친구와 함께 즐기는 게임.",
+                 "独立游戏工作室，为手机和电脑打造，适合与好友一起玩。"],
+    "chip_solo": ["Single player", "Um jogador", "Un jugador", "Solo", "Einzelspieler", "Одиночная игра",
+                  "Tek oyunculu", "Pemain tunggal", "Chơi đơn", "सिंगल प्लेयर", "لاعب واحد", "シングルプレイ",
+                  "싱글 플레이", "单人游戏"],
+    "chip_rooms10": ["Online rooms · up to 10", "Salas online · até 10", "Salas en línea · hasta 10",
+                     "Salons en ligne · jusqu'à 10", "Online-Räume · bis zu 10", "Онлайн-комнаты · до 10",
+                     "Çevrim içi odalar · en fazla 10", "Ruang online · hingga 10", "Phòng trực tuyến · tối đa 10",
+                     "ऑनलाइन रूम · 10 तक", "غرف عبر الإنترنت · حتى 10", "オンラインルーム · 最大10人",
+                     "온라인 방 · 최대 10명", "线上房间 · 最多10人"],
+    "chip_online20": ["Online · up to 20", "Online · até 20", "En línea · hasta 20", "En ligne · jusqu'à 20",
+                      "Online · bis zu 20", "Онлайн · до 20", "Çevrim içi · en fazla 20", "Online · hingga 20",
+                      "Trực tuyến · tối đa 20", "ऑनलाइन · 20 तक", "عبر الإنترنت · حتى 20", "オンライン · 最大20人",
+                      "온라인 · 최대 20명", "线上 · 最多20人"],
+    "chip_bots_offline": ["Bots when offline", "Bots sem internet", "Contra bots sin conexión", "Contre des bots hors ligne",
+                          "Offline gegen Bots", "Боты без интернета", "İnternetsiz botlarla", "Bot saat offline",
+                          "Đấu bot khi ngoại tuyến", "ऑफ़लाइन बॉट्स से", "بوتات دون إنترنت", "オフラインはボット戦",
+                          "오프라인은 봇 대전", "离线可打机器人"],
+    "chip_coop8": ["Co-op · up to 8", "Cooperativo · até 8", "Cooperativo · hasta 8", "Coop · jusqu'à 8",
+                   "Koop · bis zu 8", "Кооператив · до 8", "Co-op · en fazla 8", "Co-op · hingga 8",
+                   "Co-op · tối đa 8", "को-ऑप · 8 तक", "تعاوني · حتى 8", "協力プレイ · 最大8人",
+                   "협동 · 최대 8명", "合作 · 最多8人"],
+    "chip_online": ["Online with friends", "Online com amigos", "En línea con amigos", "En ligne entre amis",
+                    "Online mit Freunden", "Онлайн с друзьями", "Arkadaşlarla çevrim içi", "Online bersama teman",
+                    "Trực tuyến với bạn bè", "दोस्तों के साथ ऑनलाइन", "عبر الإنترنت مع الأصدقاء", "フレンドとオンライン",
+                    "친구와 온라인", "与好友线上"],
+    "chip_online_friend": ["Online with a friend", "Online com um amigo", "En línea con un amigo",
+                           "En ligne avec un ami", "Online mit einem Freund", "Онлайн с другом",
+                           "Bir arkadaşla çevrim içi", "Online dengan seorang teman", "Trực tuyến với một người bạn",
+                           "एक दोस्त के साथ ऑनलाइन", "عبر الإنترنت مع صديق", "フレンドと2人でオンライン",
+                           "친구와 둘이 온라인", "与一位好友线上"],
+    "chip_fighters8": ["8 fighters", "8 lutadores", "8 luchadores", "8 combattants", "8 Kämpfer", "8 бойцов",
+                       "8 dövüşçü", "8 petarung", "8 đấu sĩ", "8 फ़ाइटर", "8 مقاتلين", "ファイター8人",
+                       "파이터 8명", "8名斗士"],
+    "chip_vsbots": ["Campaign vs bots", "Campanha contra bots", "Campaña contra bots", "Campagne contre des bots",
+                    "Kampagne gegen Bots", "Кампания против ботов", "Botlara karşı kampanya", "Kampanye melawan bot",
+                    "Chiến dịch đấu bot", "बॉट्स के ख़िलाफ़ अभियान", "حملة ضد البوتات", "ボット相手のキャンペーン",
+                    "봇 상대 캠페인", "人机战役"],
+    "chip_4v4": ["4v4 online", "4 contra 4 online", "4 contra 4 en línea", "4 contre 4 en ligne",
+                 "4 gegen 4 online", "4 на 4 онлайн", "Çevrim içi 4'e 4", "4 lawan 4 online",
+                 "4 đấu 4 trực tuyến", "4 बनाम 4 ऑनलाइन", "4 ضد 4 عبر الإنترنت", "オンライン4対4",
+                 "온라인 4대4", "线上4对4"],
     "wishlist": ["Add to wishlist", "Lista de desejos", "Añadir a deseados", "Ajouter à la liste de souhaits",
                  "Auf die Wunschliste", "В список желаемого", "İstek listesine ekle", "Tambah ke daftar keinginan",
                  "Thêm vào danh sách mong muốn", "विशलिस्ट में जोड़ें", "أضف إلى قائمة الأمنيات",
@@ -138,7 +194,7 @@ NOVOS = {
 # Selo igual ao de outro jogo (mesmo texto nas 14 línguas)
 COPIAR = {"bonkatraz_tag": "sordim_tag"}
 
-REMOVER =["about_p2"]  # texto dos nomes em hebraico: saiu do site em 27/11
+REMOVER =["about_p2", "chip_arena5"]  # texto dos nomes em hebraico: saiu do site em 27/11
 
 for i, code in enumerate(LANGS):
     p = os.path.join(ROOT, "lang", code + ".json")

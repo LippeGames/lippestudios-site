@@ -2,7 +2,7 @@
  "nav_games": "Game",
  "nav_about": "Tentang",
  "nav_contact": "Kontak",
- "hero_sub": "Game independen, dibuat untuk dimainkan bersama.",
+ "hero_sub": "Studio independen game ponsel dan PC, dibuat untuk dimainkan bersama teman.",
  "hero_cta": "Lihat game kami",
  "pub_title": "Sudah rilis",
  "dev_title": "Dalam pengembangan",
@@ -67,5 +67,15 @@
  "press_screens": "Tangkapan layar (klik untuk ukuran penuh)",
  "press_keyart": "Key art",
  "press_back": "Kembali ke situs",
- "bonkatraz_tag": "Dalam pengembangan · PC (Steam)"
+ "bonkatraz_tag": "Dalam pengembangan · PC (Steam)",
+ "chip_solo": "Pemain tunggal",
+ "chip_rooms10": "Ruang online · hingga 10",
+ "chip_online20": "Online · hingga 20",
+ "chip_bots_offline": "Bot saat offline",
+ "chip_coop8": "Co-op · hingga 8",
+ "chip_online": "Online bersama teman",
+ "chip_vsbots": "Kampanye melawan bot",
+ "chip_4v4": "4 lawan 4 online",
+ "chip_online_friend": "Online dengan seorang teman",
+ "chip_fighters8": "8 petarung"
 }

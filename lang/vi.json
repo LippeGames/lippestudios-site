@@ -2,7 +2,7 @@
  "nav_games": "Trò chơi",
  "nav_about": "Giới thiệu",
  "nav_contact": "Liên hệ",
- "hero_sub": "Trò chơi độc lập, làm ra để chơi cùng nhau.",
+ "hero_sub": "Studio độc lập làm game cho di động và PC, để chơi cùng bạn bè.",
  "hero_cta": "Xem các trò chơi",
  "pub_title": "Đã phát hành",
  "dev_title": "Đang phát triển",
@@ -67,5 +67,15 @@
  "press_screens": "Ảnh chụp màn hình (bấm để mở kích thước đầy đủ)",
  "press_keyart": "Ảnh bìa",
  "press_back": "Quay lại trang web",
- "bonkatraz_tag": "Đang phát triển · PC (Steam)"
+ "bonkatraz_tag": "Đang phát triển · PC (Steam)",
+ "chip_solo": "Chơi đơn",
+ "chip_rooms10": "Phòng trực tuyến · tối đa 10",
+ "chip_online20": "Trực tuyến · tối đa 20",
+ "chip_bots_offline": "Đấu bot khi ngoại tuyến",
+ "chip_coop8": "Co-op · tối đa 8",
+ "chip_online": "Trực tuyến với bạn bè",
+ "chip_vsbots": "Chiến dịch đấu bot",
+ "chip_4v4": "4 đấu 4 trực tuyến",
+ "chip_online_friend": "Trực tuyến với một người bạn",
+ "chip_fighters8": "8 đấu sĩ"
 }

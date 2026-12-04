@@ -2,7 +2,7 @@
  "nav_games": "Oyunlar",
  "nav_about": "Hakkında",
  "nav_contact": "İletişim",
- "hero_sub": "Birlikte oynamak için yapılmış bağımsız oyunlar.",
+ "hero_sub": "Mobil ve PC için, arkadaşlarla oynanacak oyunlar yapan bağımsız stüdyo.",
  "hero_cta": "Oyunlarımızı gör",
  "pub_title": "Yayınlananlar",
  "dev_title": "Geliştirilenler",
@@ -67,5 +67,15 @@
  "press_screens": "Ekran görüntüleri (tam boyut için tıklayın)",
  "press_keyart": "Ana görsel",
  "press_back": "Siteye dön",
- "bonkatraz_tag": "Geliştiriliyor · PC (Steam)"
+ "bonkatraz_tag": "Geliştiriliyor · PC (Steam)",
+ "chip_solo": "Tek oyunculu",
+ "chip_rooms10": "Çevrim içi odalar · en fazla 10",
+ "chip_online20": "Çevrim içi · en fazla 20",
+ "chip_bots_offline": "İnternetsiz botlarla",
+ "chip_coop8": "Co-op · en fazla 8",
+ "chip_online": "Arkadaşlarla çevrim içi",
+ "chip_vsbots": "Botlara karşı kampanya",
+ "chip_4v4": "Çevrim içi 4'e 4",
+ "chip_online_friend": "Bir arkadaşla çevrim içi",
+ "chip_fighters8": "8 dövüşçü"
 }

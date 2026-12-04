@@ -2,7 +2,7 @@
  "nav_games": "Spiele",
  "nav_about": "Über uns",
  "nav_contact": "Kontakt",
- "hero_sub": "Unabhängige Spiele, gemacht zum gemeinsamen Spielen.",
+ "hero_sub": "Unabhängiges Studio für Handy- und PC-Spiele, gemacht zum Spielen mit Freunden.",
  "hero_cta": "Unsere Spiele ansehen",
  "pub_title": "Veröffentlicht",
  "dev_title": "In Entwicklung",
@@ -67,5 +67,15 @@
  "press_screens": "Screenshots (anklicken für volle Größe)",
  "press_keyart": "Key Art",
  "press_back": "Zurück zur Website",
- "bonkatraz_tag": "In Entwicklung · PC (Steam)"
+ "bonkatraz_tag": "In Entwicklung · PC (Steam)",
+ "chip_solo": "Einzelspieler",
+ "chip_rooms10": "Online-Räume · bis zu 10",
+ "chip_online20": "Online · bis zu 20",
+ "chip_bots_offline": "Offline gegen Bots",
+ "chip_coop8": "Koop · bis zu 8",
+ "chip_online": "Online mit Freunden",
+ "chip_vsbots": "Kampagne gegen Bots",
+ "chip_4v4": "4 gegen 4 online",
+ "chip_online_friend": "Online mit einem Freund",
+ "chip_fighters8": "8 Kämpfer"
 }
