@@ -30,7 +30,7 @@ function pickLang() {
 }
 
 function apply(code) {
-  return getJSON(BASE + "lang/" + code + ".json?v=20261203d").then(function (t) {
+  return getJSON(BASE + "lang/" + code + ".json?v=20261203e").then(function (t) {
     var nodes = document.querySelectorAll("[data-i18n]");
     for (var i = 0; i < nodes.length; i++) {
       var v = t[nodes[i].getAttribute("data-i18n")];
@@ -172,7 +172,7 @@ guards[0].addEventListener("focus", function () { lastInside().focus(); });
 guards[1].addEventListener("focus", function () { modal.querySelector(".vmodal-close").focus(); });
 }
 
-getJSON(BASE + "lang/index.json?v=20261203d").then(function (idx) {
+getJSON(BASE + "lang/index.json?v=20261203e").then(function (idx) {
   select.innerHTML = "";
   idx.languages.forEach(function (l) {
     codes.push(l.code);
@@ -201,8 +201,8 @@ if (joinForm) {
     var streamer = tipoSel.value === "streamer";
     var jogo = joinForm.elements.jogo.value;
     var canal = joinForm.elements.canal.value.trim();
-    var assunto = (streamer ? "Streamer sign-up" : "Tester sign-up") + " - " + jogo;
-    var corpo = "Type: " + (streamer ? "Streamer / creator" : "Tester") +
+    var assunto = (streamer ? "Streamer sign-up" : "Player / tester sign-up") + " - " + jogo;
+    var corpo = "Type: " + (streamer ? "Streamer / creator" : "Player / tester") +
       "\nGame: " + jogo +
       (streamer ? "\nChannel: " + (canal || "-") : "") +
       "\nSite language: " + (document.documentElement.lang || "en") + "\n\n";
