@@ -95,5 +95,7 @@
  "join_email": "Deine E-Mail",
  "join_privacy": "Wir nutzen deine E-Mail nur, um dich wegen der Tests zu kontaktieren. Kein Spam.",
  "join_ok": "Danke! Wir schreiben dir, sobald es einen Test für dich gibt.",
- "join_err": "Senden fehlgeschlagen. Versuch es noch einmal oder schreib uns."
+ "join_err": "Senden fehlgeschlagen. Versuch es noch einmal oder schreib uns.",
+ "join_platform": "Plattform",
+ "join_other": "Andere"
 }

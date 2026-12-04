@@ -95,5 +95,7 @@
  "join_email": "E-posta adresin",
  "join_privacy": "E-postanı yalnızca testlerle ilgili sana ulaşmak için kullanırız. Spam yok.",
  "join_ok": "Teşekkürler! Senin için bir test olduğunda sana yazacağız.",
- "join_err": "Gönderilemedi. Tekrar dene ya da bize yaz."
+ "join_err": "Gönderilemedi. Tekrar dene ya da bize yaz.",
+ "join_platform": "Platform",
+ "join_other": "Diğer"
 }

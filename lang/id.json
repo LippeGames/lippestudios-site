@@ -95,5 +95,7 @@
  "join_email": "Email kamu",
  "join_privacy": "Kami hanya memakai emailmu untuk menghubungimu soal tes. Tanpa spam.",
  "join_ok": "Terima kasih! Kami akan mengirim email saat ada tes untukmu.",
- "join_err": "Gagal mengirim. Coba lagi atau kirim email ke kami."
+ "join_err": "Gagal mengirim. Coba lagi atau kirim email ke kami.",
+ "join_platform": "Platform",
+ "join_other": "Lainnya"
 }

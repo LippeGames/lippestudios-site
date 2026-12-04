@@ -11,6 +11,11 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 LANGS = ["en", "pt", "es", "fr", "de", "ru", "tr", "id", "vi", "hi", "ar", "ja", "ko", "zh"]
 
 NOVOS = {
+    # 04/12: plataforma do canal (Twitch / YouTube / Outra) no formulário de streamers
+    "join_platform": ["Platform", "Plataforma", "Plataforma", "Plateforme", "Plattform", "Платформа", "Platform",
+                      "Platform", "Nền tảng", "प्लेटफ़ॉर्म", "المنصة", "プラットフォーム", "플랫폼", "平台"],
+    "join_other": ["Other", "Outra", "Otra", "Autre", "Andere", "Другая", "Diğer", "Lainnya", "Khác", "अन्य",
+                   "أخرى", "その他", "기타", "其他"],
     # 03/12 noite (pacote do Antigravity aprovado pelo Philippe): streamers/testadores, Poo Tycoon, zip da imprensa.
     "dev_note": ["Want to try one of these games before launch?", "Quer testar um destes jogos antes do lançamento?",
                  "¿Quieres probar uno de estos juegos antes del lanzamiento?", "Envie d'essayer l'un de ces jeux avant sa sortie ?",

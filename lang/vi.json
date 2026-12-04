@@ -95,5 +95,7 @@
  "join_email": "Email của bạn",
  "join_privacy": "Chúng tôi chỉ dùng email của bạn để liên hệ về các đợt thử nghiệm. Không spam.",
  "join_ok": "Cảm ơn bạn! Chúng tôi sẽ gửi email khi có đợt thử nghiệm dành cho bạn.",
- "join_err": "Không gửi được. Hãy thử lại hoặc gửi email cho chúng tôi."
+ "join_err": "Không gửi được. Hãy thử lại hoặc gửi email cho chúng tôi.",
+ "join_platform": "Nền tảng",
+ "join_other": "Khác"
 }

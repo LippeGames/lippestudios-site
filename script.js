@@ -30,7 +30,7 @@ function pickLang() {
 }
 
 function apply(code) {
-  return getJSON(BASE + "lang/" + code + ".json?v=20261204c").then(function (t) {
+  return getJSON(BASE + "lang/" + code + ".json?v=20261204f").then(function (t) {
     var nodes = document.querySelectorAll("[data-i18n]");
     for (var i = 0; i < nodes.length; i++) {
       var v = t[nodes[i].getAttribute("data-i18n")];
@@ -187,7 +187,7 @@ guards[0].addEventListener("focus", function () { lastInside().focus(); });
 guards[1].addEventListener("focus", function () { modal.querySelector(".vmodal-close").focus(); });
 }
 
-getJSON(BASE + "lang/index.json?v=20261204c").then(function (idx) {
+getJSON(BASE + "lang/index.json?v=20261204f").then(function (idx) {
   select.innerHTML = "";
   idx.languages.forEach(function (l) {
     codes.push(l.code);
@@ -221,11 +221,26 @@ if (joinForm) {
   var sendBtn = joinForm.querySelector("button[type=submit]");
   // O canal só aparece (e só é obrigatório) para streamer/creator. Campo escondido não pode ser
   // obrigatório: o navegador travaria o envio sem mostrar onde.
+  // Começo fixo do endereço de cada plataforma: a pessoa só digita o nome do canal.
+  var PREFIXOS = { twitch: "twitch.tv/", youtube: "youtube.com/@", outra: "" };
+  var redeSel = joinForm.elements.rede, prefixo = joinForm.querySelector(".join-prefixo");
+  var syncRede = function () {
+    prefixo.textContent = PREFIXOS[redeSel.value] || "";
+    joinForm.elements.canal.placeholder = redeSel.value === "outra" ? "https://…" : "";
+  };
+  redeSel.addEventListener("change", syncRede);
   var syncCanal = function () {
     var streamer = tipoSel.value === "streamer";
     canalBox.style.display = streamer ? "" : "none";
     joinForm.elements.canal.required = streamer;
     joinForm.elements.canal.disabled = !streamer; // desligado = o navegador nem confere o que sobrou nele
+    syncRede();
+  };
+  // O que vai para o formulário: começo fixo + nome. Se a pessoa colou o link inteiro, vai como colou.
+  var canalCompleto = function () {
+    var v = joinForm.elements.canal.value.trim(), pre = PREFIXOS[redeSel.value] || "";
+    if (!pre || /^(https?:\/\/|www\.)|[a-z0-9-]+\.[a-z]{2,}\//i.test(v)) return v;
+    return pre + v.replace(/^@+/, "");
   };
   tipoSel.addEventListener("change", syncCanal);
   syncCanal();
@@ -236,14 +251,15 @@ if (joinForm) {
     e.preventDefault();
     if (enviando) return;
     okMsg.hidden = true; errMsg.hidden = true;
-    // campo-isca preenchido = robô: finge que deu certo e não manda nada
-    if (joinForm.elements.hp_x.value) { okMsg.hidden = false; joinForm.reset(); syncCanal(); return; }
+    // Campo-isca preenchido: pode ser robô, mas o preenchimento automático do Chrome no celular
+    // também preenche (04/12: a inscrição do Philippe sumia assim). Então manda sempre, só marcado.
+    var suspeito = joinForm.elements.hp_x.value ? " (campo-isca preenchido)" : "";
     var streamer = tipoSel.value === "streamer";
     var dados = new URLSearchParams();
-    dados.append(JOIN_CAMPOS.tipo, streamer ? "Creator / streamer" : "Tester");
+    dados.append(JOIN_CAMPOS.tipo, (streamer ? "Creator / streamer" : "Tester") + suspeito);
     dados.append(JOIN_CAMPOS.jogo, joinForm.elements.jogo.value);
     dados.append(JOIN_CAMPOS.email, joinForm.elements.email.value.trim());
-    dados.append(JOIN_CAMPOS.canal, streamer ? joinForm.elements.canal.value.trim() : "");
+    dados.append(JOIN_CAMPOS.canal, streamer ? canalCompleto() : "");
     dados.append(JOIN_CAMPOS.idioma, document.documentElement.lang || "en");
     enviando = true;
     sendBtn.setAttribute("aria-disabled", "true");

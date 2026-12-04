@@ -95,5 +95,7 @@
  "join_email": "Seu e-mail",
  "join_privacy": "Usamos seu e-mail só para falar com você sobre os testes. Nada de spam.",
  "join_ok": "Obrigado! Vamos te escrever quando tiver um teste para você.",
- "join_err": "Não foi possível enviar. Tente de novo ou escreva para nós."
+ "join_err": "Não foi possível enviar. Tente de novo ou escreva para nós.",
+ "join_platform": "Plataforma",
+ "join_other": "Outra"
 }

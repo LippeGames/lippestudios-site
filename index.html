@@ -10,7 +10,7 @@
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://lippestudios.com/">
 <meta property="og:site_name" content="Lippe Studios">
-<meta property="og:image" content="https://lippestudios.com/img/og.jpg?v=20261204c">
+<meta property="og:image" content="https://lippestudios.com/img/og.jpg?v=20261204f">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Lippe Studios">
@@ -24,7 +24,7 @@
 </script>
 <link rel="canonical" href="https://lippestudios.com/">
 <link rel="icon" type="image/png" href="img/favicon.png">
-<link rel="stylesheet" href="style.css?v=20261204c">
+<link rel="stylesheet" href="style.css?v=20261204f">
 </head>
 <body>
 
@@ -203,8 +203,16 @@
             <option value="streamer" data-i18n="join_streamer">a streamer / creator</option>
             <option value="tester" data-i18n="join_tester">a player / tester</option>
           </select></label>
-        <label class="join-channel"><span data-i18n="join_channel">Your channel (Twitch, YouTube, TikTok…)</span>
-          <input name="canal" type="text" maxlength="200" pattern=".*\S.*" autocomplete="url" placeholder="twitch.tv/…"></label>
+        <div class="join-channel">
+          <label for="join-canal" data-i18n="join_channel">Your channel (Twitch, YouTube, TikTok…)</label>
+          <span class="join-canal">
+            <select name="rede" aria-label="Platform" data-i18n-aria="join_platform">
+              <option value="twitch">Twitch</option>
+              <option value="youtube">YouTube</option>
+              <option value="outra" data-i18n="join_other">Other</option>
+            </select>
+            <span class="join-canal-campo"><label for="join-canal" class="join-prefixo">twitch.tv/</label><input id="join-canal" name="canal" type="text" maxlength="200" pattern=".*\S.*" autocomplete="off" autocapitalize="off" spellcheck="false"></span>
+          </span></div>
         <label><span data-i18n="join_game">Game</span>
           <select name="jogo">
             <option value="Any game" data-i18n="join_any">Any game</option>
@@ -212,7 +220,7 @@
           </select></label>
         <label><span data-i18n="join_email">Your email</span>
           <input name="email" type="email" required maxlength="200" autocomplete="email" placeholder="name@example.com"></label>
-        <div class="join-hp" aria-hidden="true"><input name="hp_x" type="text" tabindex="-1" autocomplete="off"></div>
+        <div class="join-hp" aria-hidden="true" inert><input name="hp_x" type="text" tabindex="-1" autocomplete="off"></div>
         <button class="btn" type="submit" data-i18n="join_send">Sign up</button>
         <p class="join-note" data-i18n="join_privacy">We only use your email to contact you about tests. No spam.</p>
         <p class="join-msg" role="status" aria-live="polite">
@@ -251,6 +259,6 @@
   <span class="vmodal-guard" tabindex="0"></span>
 </div>
 
-<script src="script.js?v=20261204c"></script>
+<script src="script.js?v=20261204f"></script>
 </body>
 </html>
