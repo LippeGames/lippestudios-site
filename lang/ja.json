@@ -88,8 +88,12 @@
  "join_channel": "あなたのチャンネル（Twitch、YouTube、TikTokなど）",
  "join_game": "ゲーム",
  "join_any": "どれでも",
- "join_send": "メールで送信",
- "join_fallback": "開かない場合はこちらへ：",
+ "join_send": "応募する",
+ "join_fallback": "お問い合わせはこちらへ：",
  "chip_tycoon": "農場経営",
- "press_zip": "すべてダウンロード (.zip)"
+ "press_zip": "すべてダウンロード (.zip)",
+ "join_email": "メールアドレス",
+ "join_privacy": "メールアドレスはテストのご連絡にのみ使用します。迷惑メールは送りません。",
+ "join_ok": "ありがとうございます！テストの準備ができたらメールでお知らせします。",
+ "join_err": "送信できませんでした。もう一度お試しいただくか、メールでご連絡ください。"
 }

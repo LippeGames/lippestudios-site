@@ -88,8 +88,12 @@
  "join_channel": "내 채널 (Twitch, YouTube, TikTok…)",
  "join_game": "게임",
  "join_any": "모든 게임",
- "join_send": "이메일로 보내기",
- "join_fallback": "열리지 않나요? 이메일:",
+ "join_send": "신청하기",
+ "join_fallback": "궁금한 점은 이메일로:",
  "chip_tycoon": "농장 타이쿤",
- "press_zip": "전체 다운로드 (.zip)"
+ "press_zip": "전체 다운로드 (.zip)",
+ "join_email": "이메일",
+ "join_privacy": "이메일은 테스트 관련 연락에만 사용합니다. 스팸은 보내지 않아요.",
+ "join_ok": "감사합니다! 테스트가 준비되면 이메일로 알려 드릴게요.",
+ "join_err": "보내지 못했어요. 다시 시도하거나 이메일을 보내 주세요."
 }

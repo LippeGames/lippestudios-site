@@ -88,8 +88,12 @@
  "join_channel": "你的频道（Twitch、YouTube、TikTok…）",
  "join_game": "游戏",
  "join_any": "任意游戏",
- "join_send": "通过邮件发送",
- "join_fallback": "没有打开？请发邮件至",
+ "join_send": "报名",
+ "join_fallback": "有问题？请发邮件至",
  "chip_tycoon": "农场经营",
- "press_zip": "全部下载 (.zip)"
+ "press_zip": "全部下载 (.zip)",
+ "join_email": "你的邮箱",
+ "join_privacy": "你的邮箱仅用于联系测试事宜，绝不发送垃圾邮件。",
+ "join_ok": "谢谢！有适合你的测试时，我们会发邮件通知你。",
+ "join_err": "发送失败。请重试或给我们发邮件。"
 }

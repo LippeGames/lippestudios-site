@@ -88,8 +88,12 @@
  "join_channel": "Your channel (Twitch, YouTube, TikTok…)",
  "join_game": "Game",
  "join_any": "Any game",
- "join_send": "Send by email",
- "join_fallback": "Nothing opened? Email us at",
+ "join_send": "Sign up",
+ "join_fallback": "Questions? Email us at",
  "chip_tycoon": "Farm tycoon",
- "press_zip": "Download everything (.zip)"
+ "press_zip": "Download everything (.zip)",
+ "join_email": "Your email",
+ "join_privacy": "We only use your email to contact you about tests. No spam.",
+ "join_ok": "Thanks! We'll email you when there's a test for you.",
+ "join_err": "Couldn't send. Please try again or email us."
 }

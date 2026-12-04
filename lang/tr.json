@@ -88,8 +88,12 @@
  "join_channel": "Kanalın (Twitch, YouTube, TikTok…)",
  "join_game": "Oyun",
  "join_any": "Herhangi bir oyun",
- "join_send": "E-postayla gönder",
- "join_fallback": "Bir şey açılmadı mı? Bize yaz:",
+ "join_send": "Kaydol",
+ "join_fallback": "Soruların mı var? Bize yaz:",
  "chip_tycoon": "Çiftlik işletme oyunu",
- "press_zip": "Hepsini indir (.zip)"
+ "press_zip": "Hepsini indir (.zip)",
+ "join_email": "E-posta adresin",
+ "join_privacy": "E-postanı yalnızca testlerle ilgili sana ulaşmak için kullanırız. Spam yok.",
+ "join_ok": "Teşekkürler! Senin için bir test olduğunda sana yazacağız.",
+ "join_err": "Gönderilemedi. Tekrar dene ya da bize yaz."
 }

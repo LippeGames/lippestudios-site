@@ -24,7 +24,7 @@
 </script>
 <link rel="canonical" href="https://lippestudios.com/">
 <link rel="icon" type="image/png" href="img/favicon.png">
-<link rel="stylesheet" href="style.css?v=20261203f">
+<link rel="stylesheet" href="style.css?v=20261204">
 </head>
 <body>
 
@@ -193,11 +193,11 @@
     </p>
     <p><a class="btn small ghost" href="press/" data-i18n="press_kit">Press kit</a></p>
 
-    <!-- Streamers e testadores (03/12): o formulário só monta um e-mail para contato@ (site estático, sem servidor) -->
+    <!-- Streamers e testadores (03/12; desde 04/12 grava no Formulário Google, ver o fim do script.js) -->
     <div id="join" class="join">
       <h3 data-i18n="join_title">Streamers &amp; testers</h3>
       <p data-i18n="join_text">Play our games before launch. Streamers and creators get early access and a shout-out for their channel on our social media. Players try the games early, share feedback and report any bugs they find.</p>
-      <form id="join-form" class="join-form" action="mailto:contato@lippestudios.com" method="post" enctype="text/plain">
+      <form id="join-form" class="join-form">
         <label><span data-i18n="join_type">I am</span>
           <select name="tipo">
             <option value="streamer" data-i18n="join_streamer">a streamer / creator</option>
@@ -210,9 +210,16 @@
             <option value="Any game" data-i18n="join_any">Any game</option>
             <option>Sarrafo</option><option>Sordim</option><option>Crav</option><option>Bonkatraz</option>
           </select></label>
-        <button class="btn" type="submit" data-i18n="join_send">Send by email</button>
+        <label><span data-i18n="join_email">Your email</span>
+          <input name="email" type="email" required maxlength="200" autocomplete="email" placeholder="name@example.com"></label>
+        <div class="join-hp" aria-hidden="true"><input name="hp_x" type="text" tabindex="-1" autocomplete="off"></div>
+        <button class="btn" type="submit" data-i18n="join_send">Sign up</button>
+        <p class="join-note" data-i18n="join_privacy">We only use your email to contact you about tests. No spam.</p>
+        <p class="join-msg" role="status" aria-live="polite">
+          <span class="join-ok" data-i18n="join_ok" hidden>Thanks! We'll email you when there's a test for you.</span>
+          <span class="join-err" data-i18n="join_err" hidden>Couldn't send. Please try again or email us.</span></p>
       </form>
-      <p class="join-fallback"><span data-i18n="join_fallback">Nothing opened? Email us at</span>
+      <p class="join-fallback"><span data-i18n="join_fallback">Questions? Email us at</span>
         <a href="mailto:contato@lippestudios.com">contato@lippestudios.com</a></p>
     </div>
   </section>
@@ -244,6 +251,6 @@
   <span class="vmodal-guard" tabindex="0"></span>
 </div>
 
-<script src="script.js?v=20261203f"></script>
+<script src="script.js?v=20261204"></script>
 </body>
 </html>

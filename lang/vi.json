@@ -88,8 +88,12 @@
  "join_channel": "Kênh của bạn (Twitch, YouTube, TikTok…)",
  "join_game": "Game",
  "join_any": "Game bất kỳ",
- "join_send": "Gửi qua email",
- "join_fallback": "Không mở được? Gửi email tới",
+ "join_send": "Đăng ký",
+ "join_fallback": "Có câu hỏi? Gửi email tới",
  "chip_tycoon": "Tycoon nông trại",
- "press_zip": "Tải tất cả (.zip)"
+ "press_zip": "Tải tất cả (.zip)",
+ "join_email": "Email của bạn",
+ "join_privacy": "Chúng tôi chỉ dùng email của bạn để liên hệ về các đợt thử nghiệm. Không spam.",
+ "join_ok": "Cảm ơn bạn! Chúng tôi sẽ gửi email khi có đợt thử nghiệm dành cho bạn.",
+ "join_err": "Không gửi được. Hãy thử lại hoặc gửi email cho chúng tôi."
 }

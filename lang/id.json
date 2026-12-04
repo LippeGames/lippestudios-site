@@ -88,8 +88,12 @@
  "join_channel": "Kanalmu (Twitch, YouTube, TikTok…)",
  "join_game": "Game",
  "join_any": "Game apa saja",
- "join_send": "Kirim lewat email",
- "join_fallback": "Tidak terbuka? Kirim email ke",
+ "join_send": "Daftar",
+ "join_fallback": "Ada pertanyaan? Kirim email ke",
  "chip_tycoon": "Tycoon peternakan",
- "press_zip": "Unduh semua (.zip)"
+ "press_zip": "Unduh semua (.zip)",
+ "join_email": "Email kamu",
+ "join_privacy": "Kami hanya memakai emailmu untuk menghubungimu soal tes. Tanpa spam.",
+ "join_ok": "Terima kasih! Kami akan mengirim email saat ada tes untukmu.",
+ "join_err": "Gagal mengirim. Coba lagi atau kirim email ke kami."
 }

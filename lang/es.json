@@ -88,8 +88,12 @@
  "join_channel": "Tu canal (Twitch, YouTube, TikTok…)",
  "join_game": "Juego",
  "join_any": "Cualquier juego",
- "join_send": "Enviar por correo",
- "join_fallback": "¿No se abrió nada? Escríbenos a",
+ "join_send": "Quiero participar",
+ "join_fallback": "¿Dudas? Escríbenos a",
  "chip_tycoon": "Tycoon de granja",
- "press_zip": "Descargar todo (.zip)"
+ "press_zip": "Descargar todo (.zip)",
+ "join_email": "Tu correo",
+ "join_privacy": "Solo usamos tu correo para contactarte sobre las pruebas. Nada de spam.",
+ "join_ok": "¡Gracias! Te escribiremos cuando haya una prueba para ti.",
+ "join_err": "No se pudo enviar. Inténtalo de nuevo o escríbenos."
 }
