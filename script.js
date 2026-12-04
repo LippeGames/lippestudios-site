@@ -30,7 +30,7 @@ function pickLang() {
 }
 
 function apply(code) {
-  return getJSON(BASE + "lang/" + code + ".json?v=20261204").then(function (t) {
+  return getJSON(BASE + "lang/" + code + ".json?v=20261204c").then(function (t) {
     var nodes = document.querySelectorAll("[data-i18n]");
     for (var i = 0; i < nodes.length; i++) {
       var v = t[nodes[i].getAttribute("data-i18n")];
@@ -129,6 +129,10 @@ function stepVideo(dir) {
   } catch (e) { /* player ainda carregando */ }
 }
 
+// Celular em pé (tela de toque, estreita e mais alta que larga). Tela cheia automática NÃO:
+// com ela o botão de tela cheia do próprio YouTube deixa de funcionar direito.
+var emPe = window.matchMedia("(pointer: coarse) and (max-width: 760px) and (orientation: portrait)");
+
 function closeVideo() {
   if (modal.hidden) return;
   modal.hidden = true;
@@ -143,13 +147,24 @@ document.addEventListener("click", function (e) {
   if (b) {
     e.preventDefault();
     lastBtn = b;
-    openVideo(b.getAttribute("data-video"), b.hasAttribute("data-vertical"), b.getAttribute("data-playlist"));
+    var id = b.getAttribute("data-video"), vertical = b.hasAttribute("data-vertical");
+    // Celular em pé: abre a versão em pé do vídeo (o Short do mesmo jogo), que enche a tela.
+    var celular = b.getAttribute("data-video-celular");
+    if (celular && emPe.matches) { id = celular; vertical = true; }
+    openVideo(id, vertical, b.getAttribute("data-playlist"));
   }
 });
 modal.addEventListener("click", function (e) {
   if (e.target.closest(".vmodal-prev")) { stepVideo(-1); return; }
   if (e.target.closest(".vmodal-next")) { stepVideo(1); return; }
-  if (e.target === modal || e.target.closest(".vmodal-close")) closeVideo();
+  if (e.target.closest(".vmodal-close")) { closeVideo(); return; }
+  if (e.target !== modal) return;
+  // no celular as setinhas ficam embaixo do vídeo: um toque no vão entre elas não fecha a janela
+  if (modal.classList.contains("has-list")) {
+    var bx = modal.querySelector(".vmodal-box").getBoundingClientRect();
+    if (e.clientY > bx.bottom && e.clientY < bx.bottom + 70 && e.clientX > bx.left && e.clientX < bx.right) return;
+  }
+  closeVideo();
 });
 document.addEventListener("keydown", function (e) {
   if (modal.hidden) return;
@@ -172,7 +187,7 @@ guards[0].addEventListener("focus", function () { lastInside().focus(); });
 guards[1].addEventListener("focus", function () { modal.querySelector(".vmodal-close").focus(); });
 }
 
-getJSON(BASE + "lang/index.json?v=20261204").then(function (idx) {
+getJSON(BASE + "lang/index.json?v=20261204c").then(function (idx) {
   select.innerHTML = "";
   idx.languages.forEach(function (l) {
     codes.push(l.code);
@@ -204,11 +219,22 @@ if (joinForm) {
   var okMsg = joinForm.querySelector(".join-ok");
   var errMsg = joinForm.querySelector(".join-err");
   var sendBtn = joinForm.querySelector("button[type=submit]");
-  var syncCanal = function () { canalBox.style.display = tipoSel.value === "streamer" ? "" : "none"; };
+  // O canal só aparece (e só é obrigatório) para streamer/creator. Campo escondido não pode ser
+  // obrigatório: o navegador travaria o envio sem mostrar onde.
+  var syncCanal = function () {
+    var streamer = tipoSel.value === "streamer";
+    canalBox.style.display = streamer ? "" : "none";
+    joinForm.elements.canal.required = streamer;
+    joinForm.elements.canal.disabled = !streamer; // desligado = o navegador nem confere o que sobrou nele
+  };
   tipoSel.addEventListener("change", syncCanal);
   syncCanal();
+  // Enquanto envia, o botão fica "aria-disabled" em vez de "disabled": com "disabled" o navegador
+  // tira o foco dele, e quem usa só o teclado perde o lugar na página.
+  var enviando = false;
   joinForm.addEventListener("submit", function (e) {
     e.preventDefault();
+    if (enviando) return;
     okMsg.hidden = true; errMsg.hidden = true;
     // campo-isca preenchido = robô: finge que deu certo e não manda nada
     if (joinForm.elements.hp_x.value) { okMsg.hidden = false; joinForm.reset(); syncCanal(); return; }
@@ -219,7 +245,8 @@ if (joinForm) {
     dados.append(JOIN_CAMPOS.email, joinForm.elements.email.value.trim());
     dados.append(JOIN_CAMPOS.canal, streamer ? joinForm.elements.canal.value.trim() : "");
     dados.append(JOIN_CAMPOS.idioma, document.documentElement.lang || "en");
-    sendBtn.disabled = true;
+    enviando = true;
+    sendBtn.setAttribute("aria-disabled", "true");
     // rede parada: desiste em 15 s e mostra o erro, em vez de deixar o botão travado
     var ctrl = window.AbortController ? new AbortController() : null;
     var limite = ctrl ? setTimeout(function () { ctrl.abort(); }, 15000) : 0;
@@ -230,6 +257,6 @@ if (joinForm) {
       syncCanal();
     }).catch(function () {
       errMsg.hidden = false;
-    }).then(function () { clearTimeout(limite); sendBtn.disabled = false; });
+    }).then(function () { clearTimeout(limite); enviando = false; sendBtn.removeAttribute("aria-disabled"); });
   });
 }
