@@ -77,5 +77,19 @@
  "chip_vsbots": "Campaign vs bots",
  "chip_4v4": "4v4 online",
  "chip_online_friend": "Online with a friend",
- "chip_fighters8": "8 fighters"
+ "chip_fighters8": "8 fighters",
+ "dev_note": "Want to try one of these games before launch?",
+ "dev_note_cta": "Sign up here",
+ "join_title": "Streamers & testers",
+ "join_text": "Play our games before launch. Streamers and creators get early access and a shout-out for their channel on our social media. Testers help us find bugs and make the games better.",
+ "join_type": "I am",
+ "join_streamer": "a streamer / creator",
+ "join_tester": "a tester",
+ "join_channel": "Your channel (Twitch, YouTube, TikTok…)",
+ "join_game": "Game",
+ "join_any": "Any game",
+ "join_send": "Send by email",
+ "join_fallback": "Nothing opened? Email us at",
+ "chip_tycoon": "Farm tycoon",
+ "press_zip": "Download everything (.zip)"
 }

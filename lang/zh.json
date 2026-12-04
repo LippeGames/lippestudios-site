@@ -77,5 +77,19 @@
  "chip_vsbots": "人机战役",
  "chip_4v4": "线上4对4",
  "chip_online_friend": "与一位好友线上",
- "chip_fighters8": "8名斗士"
+ "chip_fighters8": "8名斗士",
+ "dev_note": "想在发布前试玩这些游戏吗？",
+ "dev_note_cta": "在此报名",
+ "join_title": "主播与测试玩家",
+ "join_text": "在发布前抢先玩我们的游戏。主播和创作者可获得抢先体验，我们会在社交媒体上推荐他们的频道。测试玩家帮助我们发现问题、改进游戏。",
+ "join_type": "我是",
+ "join_streamer": "主播 / 创作者",
+ "join_tester": "测试玩家",
+ "join_channel": "你的频道（Twitch、YouTube、TikTok…）",
+ "join_game": "游戏",
+ "join_any": "任意游戏",
+ "join_send": "通过邮件发送",
+ "join_fallback": "没有打开？请发邮件至",
+ "chip_tycoon": "农场经营",
+ "press_zip": "全部下载 (.zip)"
 }

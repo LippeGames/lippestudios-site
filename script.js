@@ -30,7 +30,7 @@ function pickLang() {
 }
 
 function apply(code) {
-  return getJSON(BASE + "lang/" + code + ".json?v=20261203c").then(function (t) {
+  return getJSON(BASE + "lang/" + code + ".json?v=20261203d").then(function (t) {
     var nodes = document.querySelectorAll("[data-i18n]");
     for (var i = 0; i < nodes.length; i++) {
       var v = t[nodes[i].getAttribute("data-i18n")];
@@ -172,7 +172,7 @@ guards[0].addEventListener("focus", function () { lastInside().focus(); });
 guards[1].addEventListener("focus", function () { modal.querySelector(".vmodal-close").focus(); });
 }
 
-getJSON(BASE + "lang/index.json?v=20261203c").then(function (idx) {
+getJSON(BASE + "lang/index.json?v=20261203d").then(function (idx) {
   select.innerHTML = "";
   idx.languages.forEach(function (l) {
     codes.push(l.code);
@@ -186,3 +186,28 @@ getJSON(BASE + "lang/index.json?v=20261203c").then(function (idx) {
   if (start !== "en") apply(start);
   select.addEventListener("change", function () { apply(select.value); });
 }).catch(function () { select.style.display = "none"; });
+
+// Formulário de streamers/testadores (03/12): o site não tem servidor, então ele só
+// monta um e-mail pronto para contato@lippestudios.com no programa de e-mail do visitante.
+var joinForm = document.getElementById("join-form");
+if (joinForm) {
+  var tipoSel = joinForm.elements.tipo;
+  var canalBox = joinForm.querySelector(".join-channel");
+  var syncCanal = function () { canalBox.style.display = tipoSel.value === "streamer" ? "" : "none"; };
+  tipoSel.addEventListener("change", syncCanal);
+  syncCanal();
+  joinForm.addEventListener("submit", function (e) {
+    e.preventDefault();
+    var streamer = tipoSel.value === "streamer";
+    var jogo = joinForm.elements.jogo.value;
+    var canal = joinForm.elements.canal.value.trim();
+    var assunto = (streamer ? "Streamer sign-up" : "Tester sign-up") + " - " + jogo;
+    var corpo = "Type: " + (streamer ? "Streamer / creator" : "Tester") +
+      "\nGame: " + jogo +
+      (streamer ? "\nChannel: " + (canal || "-") : "") +
+      "\nSite language: " + (document.documentElement.lang || "en") + "\n\n";
+    location.href = "mailto:contato@lippestudios.com?subject=" + encodeURIComponent(assunto) +
+      "&body=" + encodeURIComponent(corpo.replace(/\n/g, "\r\n"));
+  });
+}
+

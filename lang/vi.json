@@ -77,5 +77,19 @@
  "chip_vsbots": "Chiến dịch đấu bot",
  "chip_4v4": "4 đấu 4 trực tuyến",
  "chip_online_friend": "Trực tuyến với một người bạn",
- "chip_fighters8": "8 đấu sĩ"
+ "chip_fighters8": "8 đấu sĩ",
+ "dev_note": "Bạn muốn chơi thử một trong các game này trước khi ra mắt?",
+ "dev_note_cta": "Đăng ký tại đây",
+ "join_title": "Streamer & người thử nghiệm",
+ "join_text": "Chơi game của chúng tôi trước khi ra mắt. Streamer và nhà sáng tạo được truy cập sớm và được giới thiệu kênh trên mạng xã hội của chúng tôi. Người thử nghiệm giúp chúng tôi tìm lỗi và làm game hay hơn.",
+ "join_type": "Tôi là",
+ "join_streamer": "streamer / nhà sáng tạo",
+ "join_tester": "người thử nghiệm",
+ "join_channel": "Kênh của bạn (Twitch, YouTube, TikTok…)",
+ "join_game": "Game",
+ "join_any": "Game bất kỳ",
+ "join_send": "Gửi qua email",
+ "join_fallback": "Không mở được? Gửi email tới",
+ "chip_tycoon": "Tycoon nông trại",
+ "press_zip": "Tải tất cả (.zip)"
 }

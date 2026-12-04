@@ -15,9 +15,16 @@
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Lippe Studios">
 <meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Organization","name":"Lippe Studios LLC","alternateName":"Lippe Studios",
+ "url":"https://lippestudios.com/","logo":"https://lippestudios.com/press/img/lippe_studios_symbol.png",
+ "email":"contato@lippestudios.com",
+ "address":{"@type":"PostalAddress","addressLocality":"Tampa","addressRegion":"FL","addressCountry":"US"},
+ "sameAs":["https://www.youtube.com/@LippeStudios","https://www.tiktok.com/@lippestudios","https://www.instagram.com/lippestudios/","https://x.com/lippestudios","https://www.twitch.tv/lippezbr"]}
+</script>
 <link rel="canonical" href="https://lippestudios.com/">
 <link rel="icon" type="image/png" href="img/favicon.png">
-<link rel="stylesheet" href="style.css?v=20261203c">
+<link rel="stylesheet" href="style.css?v=20261203d">
 </head>
 <body>
 
@@ -65,6 +72,7 @@
 
   <section class="wrap screen">
     <h2 data-i18n="dev_title">In development</h2>
+    <p class="section-note"><span data-i18n="dev_note">Want to try one of these games before launch?</span> <a href="#join" data-i18n="dev_note_cta">Sign up here</a></p>
     <div class="grid">
       <article class="card">
         <img src="img/sarrafo.jpg" alt="Sarrafo" loading="lazy">
@@ -136,6 +144,7 @@
         <div class="card-body">
           <span class="tag soon" data-i18n="poo_tag">In development · PC (Steam)</span>
           <h3>Poo Tycoon: Total Chaos <small data-i18n="by_fazay">by Fazay Games</small></h3>
+          <ul class="chips"><li data-i18n="chip_tycoon">Farm tycoon</li></ul>
           <p data-i18n="poo_text">A chaotic farm tycoon: take care of the animals, collect the poo and build conveyors and machines. Coming soon to Steam.</p>
           <a class="btn small ghost" href="https://youtu.be/VlBej45K0L0" data-video="VlBej45K0L0" data-playlist="PLO9OgXgwyUx4" data-i18n="video" target="_blank" rel="noopener noreferrer">Watch the video</a>
         </div>
@@ -176,7 +185,33 @@
       <a href="https://www.instagram.com/lippestudios/" target="_blank" rel="noopener noreferrer">Instagram</a>
       <span>·</span>
       <a href="https://x.com/lippestudios" target="_blank" rel="noopener noreferrer">X</a>
+      <span>·</span>
+      <a href="https://www.twitch.tv/lippezbr" target="_blank" rel="noopener noreferrer">Twitch</a>
     </p>
+    <p><a class="btn small ghost" href="press/" data-i18n="press_kit">Press kit</a></p>
+
+    <!-- Streamers e testadores (03/12): o formulário só monta um e-mail para contato@ (site estático, sem servidor) -->
+    <div id="join" class="join">
+      <h3 data-i18n="join_title">Streamers &amp; testers</h3>
+      <p data-i18n="join_text">Play our games before launch. Streamers and creators get early access and a shout-out for their channel on our social media. Testers help us find bugs and make the games better.</p>
+      <form id="join-form" class="join-form" action="mailto:contato@lippestudios.com" method="post" enctype="text/plain">
+        <label><span data-i18n="join_type">I am</span>
+          <select name="tipo">
+            <option value="streamer" data-i18n="join_streamer">a streamer / creator</option>
+            <option value="tester" data-i18n="join_tester">a tester</option>
+          </select></label>
+        <label class="join-channel"><span data-i18n="join_channel">Your channel (Twitch, YouTube, TikTok…)</span>
+          <input name="canal" type="text" maxlength="200" autocomplete="url" placeholder="twitch.tv/…"></label>
+        <label><span data-i18n="join_game">Game</span>
+          <select name="jogo">
+            <option value="Any game" data-i18n="join_any">Any game</option>
+            <option>Sarrafo</option><option>Sordim</option><option>Crav</option><option>Bonkatraz</option>
+          </select></label>
+        <button class="btn" type="submit" data-i18n="join_send">Send by email</button>
+      </form>
+      <p class="join-fallback"><span data-i18n="join_fallback">Nothing opened? Email us at</span>
+        <a href="mailto:contato@lippestudios.com">contato@lippestudios.com</a></p>
+    </div>
   </section>
 
   <footer role="contentinfo">
@@ -206,6 +241,6 @@
   <span class="vmodal-guard" tabindex="0"></span>
 </div>
 
-<script src="script.js?v=20261203c"></script>
+<script src="script.js?v=20261203d"></script>
 </body>
 </html>

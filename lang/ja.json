@@ -77,5 +77,19 @@
  "chip_vsbots": "ボット相手のキャンペーン",
  "chip_4v4": "オンライン4対4",
  "chip_online_friend": "フレンドと2人でオンライン",
- "chip_fighters8": "ファイター8人"
+ "chip_fighters8": "ファイター8人",
+ "dev_note": "発売前にこれらのゲームを遊んでみたい方へ",
+ "dev_note_cta": "こちらから応募",
+ "join_title": "配信者・テスター募集",
+ "join_text": "発売前に私たちのゲームを遊べます。配信者・クリエイターには先行アクセスを提供し、SNSでチャンネルを紹介します。テスターの皆さんにはバグ探しとゲームの改善を手伝っていただきます。",
+ "join_type": "応募区分",
+ "join_streamer": "配信者・クリエイター",
+ "join_tester": "テスター",
+ "join_channel": "あなたのチャンネル（Twitch、YouTube、TikTokなど）",
+ "join_game": "ゲーム",
+ "join_any": "どれでも",
+ "join_send": "メールで送信",
+ "join_fallback": "開かない場合はこちらへ：",
+ "chip_tycoon": "農場経営",
+ "press_zip": "すべてダウンロード (.zip)"
 }

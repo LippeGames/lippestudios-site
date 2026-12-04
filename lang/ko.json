@@ -77,5 +77,19 @@
  "chip_vsbots": "봇 상대 캠페인",
  "chip_4v4": "온라인 4대4",
  "chip_online_friend": "친구와 둘이 온라인",
- "chip_fighters8": "파이터 8명"
+ "chip_fighters8": "파이터 8명",
+ "dev_note": "출시 전에 이 게임들을 먼저 해 보고 싶나요?",
+ "dev_note_cta": "여기에서 신청",
+ "join_title": "스트리머 & 테스터",
+ "join_text": "출시 전에 저희 게임을 플레이하세요. 스트리머와 크리에이터는 먼저 플레이하고 저희 SNS에서 채널을 소개받습니다. 테스터는 버그를 찾고 게임을 더 좋게 만드는 데 도움을 줍니다.",
+ "join_type": "저는",
+ "join_streamer": "스트리머 / 크리에이터",
+ "join_tester": "테스터",
+ "join_channel": "내 채널 (Twitch, YouTube, TikTok…)",
+ "join_game": "게임",
+ "join_any": "모든 게임",
+ "join_send": "이메일로 보내기",
+ "join_fallback": "열리지 않나요? 이메일:",
+ "chip_tycoon": "농장 타이쿤",
+ "press_zip": "전체 다운로드 (.zip)"
 }

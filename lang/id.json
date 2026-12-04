@@ -77,5 +77,19 @@
  "chip_vsbots": "Kampanye melawan bot",
  "chip_4v4": "4 lawan 4 online",
  "chip_online_friend": "Online dengan seorang teman",
- "chip_fighters8": "8 petarung"
+ "chip_fighters8": "8 petarung",
+ "dev_note": "Ingin mencoba salah satu game ini sebelum rilis?",
+ "dev_note_cta": "Daftar di sini",
+ "join_title": "Streamer & penguji",
+ "join_text": "Mainkan game kami sebelum rilis. Streamer dan kreator mendapat akses awal dan kanalnya kami promosikan di media sosial kami. Penguji membantu kami menemukan bug dan membuat game lebih baik.",
+ "join_type": "Saya",
+ "join_streamer": "streamer / kreator",
+ "join_tester": "penguji",
+ "join_channel": "Kanalmu (Twitch, YouTube, TikTok…)",
+ "join_game": "Game",
+ "join_any": "Game apa saja",
+ "join_send": "Kirim lewat email",
+ "join_fallback": "Tidak terbuka? Kirim email ke",
+ "chip_tycoon": "Tycoon peternakan",
+ "press_zip": "Unduh semua (.zip)"
 }
