@@ -30,7 +30,7 @@ function pickLang() {
 }
 
 function apply(code) {
-  return getJSON(BASE + "lang/" + code + ".json?v=20261205b").then(function (t) {
+  return getJSON(BASE + "lang/" + code + ".json?v=20261205c").then(function (t) {
     var nodes = document.querySelectorAll("[data-i18n]");
     for (var i = 0; i < nodes.length; i++) {
       var v = t[nodes[i].getAttribute("data-i18n")];
@@ -187,7 +187,7 @@ guards[0].addEventListener("focus", function () { lastInside().focus(); });
 guards[1].addEventListener("focus", function () { modal.querySelector(".vmodal-close").focus(); });
 }
 
-getJSON(BASE + "lang/index.json?v=20261205b").then(function (idx) {
+getJSON(BASE + "lang/index.json?v=20261205c").then(function (idx) {
   select.innerHTML = "";
   idx.languages.forEach(function (l) {
     codes.push(l.code);
@@ -263,7 +263,10 @@ if (joinForm) {
     var suspeito = joinForm.elements.hp_x.value ? " (campo-isca preenchido)" : "";
     var streamer = tipoSel.value === "streamer";
     var dados = new URLSearchParams();
-    dados.append(JOIN_CAMPOS.tipo, (streamer ? "Creator / streamer" : "Tester") + suspeito);
+    // Quem marcou "quero aparecer em Criadores parceiros" fica registrado na planilha, com a versão das regras aceitas.
+    var destaque = streamer && joinForm.elements.destaque && joinForm.elements.destaque.checked
+      ? " + quer aparecer em Criadores parceiros (aceitou regras v1 de 05/12/2026)" : "";
+    dados.append(JOIN_CAMPOS.tipo, (streamer ? "Creator / streamer" : "Tester") + destaque + suspeito);
     dados.append(JOIN_CAMPOS.jogo, joinForm.elements.jogo.value);
     dados.append(JOIN_CAMPOS.email, joinForm.elements.email.value.trim());
     dados.append(JOIN_CAMPOS.canal, streamer ? canalCompleto() : "");
@@ -283,6 +286,48 @@ if (joinForm) {
     }).then(function () { clearTimeout(limite); enviando = false; sendBtn.removeAttribute("aria-disabled"); });
   });
 }
+
+// Pedido de retirada de "Criadores parceiros" (05/12): vai para o mesmo Formulário Google da inscrição,
+// com "PEDIDO DE RETIRADA" no campo Tipo, para aparecer na mesma planilha. Prazo prometido no site: 7 dias.
+var removeForm = document.getElementById("remove-form");
+if (removeForm) {
+  var remOk = removeForm.querySelector(".join-ok"), remErr = removeForm.querySelector(".join-err");
+  var remBtn = removeForm.querySelector("button[type=submit]"), remEnviando = false;
+  removeForm.addEventListener("submit", function (e) {
+    e.preventDefault();
+    if (remEnviando) return;
+    remOk.hidden = true; remErr.hidden = true;
+    if (removeForm.elements.hp_x.value) { remOk.hidden = false; removeForm.reset(); return; } // campo-isca: robô
+    var dados = new URLSearchParams();
+    dados.append(JOIN_CAMPOS.tipo, "PEDIDO DE RETIRADA - Criadores parceiros");
+    dados.append(JOIN_CAMPOS.jogo, "-");
+    dados.append(JOIN_CAMPOS.email, removeForm.elements.email.value.trim());
+    dados.append(JOIN_CAMPOS.canal, removeForm.elements.canal.value.trim());
+    dados.append(JOIN_CAMPOS.idioma, document.documentElement.lang || "en");
+    remEnviando = true;
+    remBtn.setAttribute("aria-disabled", "true");
+    var ctrl = window.AbortController ? new AbortController() : null;
+    var limite = ctrl ? setTimeout(function () { ctrl.abort(); }, 15000) : 0;
+    fetch(JOIN_FORM, { method: "POST", mode: "no-cors", body: dados, signal: ctrl ? ctrl.signal : undefined }).then(function () {
+      remOk.hidden = false;
+      removeForm.reset();
+    }).catch(function () {
+      remErr.hidden = false;
+    }).then(function () { clearTimeout(limite); remEnviando = false; remBtn.removeAttribute("aria-disabled"); });
+  });
+}
+
+// Links "Ler as regras" (#creator-rules): abrem a caixa das regras antes de rolar até ela.
+(function () {
+  var regras = document.getElementById("creator-rules");
+  if (!regras) return;
+  function abrir() { if (location.hash === "#creator-rules") regras.open = true; }
+  document.querySelectorAll('a[href="#creator-rules"]').forEach(function (a) {
+    a.addEventListener("click", function () { regras.open = true; });
+  });
+  window.addEventListener("hashchange", abrir);
+  abrir();
+})();
 
 // Criadores parceiros (prévia 05/12): lê criadores.json e monta um cartão por criador.
 // Formato: [{"nome":"…","plataforma":"twitch|youtube|tiktok|outra","canal":"nome do canal ou https://… se outra","jogo":"Sordim"}]

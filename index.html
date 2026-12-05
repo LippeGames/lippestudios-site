@@ -11,7 +11,7 @@
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://lippestudios.com/">
 <meta property="og:site_name" content="Lippe Studios">
-<meta property="og:image" content="https://lippestudios.com/img/og.jpg?v=20261205b">
+<meta property="og:image" content="https://lippestudios.com/img/og.jpg?v=20261205c">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Lippe Studios">
@@ -25,7 +25,7 @@
 </script>
 <link rel="canonical" href="https://lippestudios.com/">
 <link rel="icon" type="image/png" href="img/favicon.png">
-<link rel="stylesheet" href="style.css?v=20261205b">
+<link rel="stylesheet" href="style.css?v=20261205c">
 </head>
 <body>
 
@@ -201,14 +201,14 @@
       <p data-i18n="creators_text">Streamers and creators who played our games. Go check out their channels!</p>
       <div class="creators-grid"></div>
       <span class="creators-played" data-i18n="creators_played" hidden>Played</span>
-      <p class="creators-cta"><a href="#join" data-i18n="creators_cta">Want to be featured here? Sign up below.</a></p>
+      <p class="creators-cta"><a href="#creator-rules" data-i18n="creators_cta">Want to be featured here? Read the rules and sign up below.</a></p>
     </div>
 
     <!-- Streamers e testadores (03/12; desde 04/12 grava no Formulário Google, ver o fim do script.js) -->
     <div id="join" class="join">
       <h3 data-i18n="join_title">Streamers &amp; testers</h3>
-      <p data-i18n="join_text">Play our games before launch. Streamers and creators get early access, a spot in our Creator partners section on this site and a shout-out on our social media. Players try the games early, share feedback and report any bugs they find.</p>
-      <form id="join-form" class="join-form">
+      <p data-i18n="join_text">Play our games before launch. Streamers and creators get early access, and a chance to be featured in our Creator partners section on this site and on our social media. Players try the games early, share feedback and report any bugs they find.</p>
+      <form id="join-form" class="join-form" method="post">
         <label><span data-i18n="join_type">I am</span>
           <select name="tipo">
             <option value="streamer" data-i18n="join_streamer">a streamer / creator</option>
@@ -224,7 +224,11 @@
               <option value="outra" data-i18n="join_other">Other</option>
             </select>
             <span class="join-canal-campo"><label for="join-canal" class="join-prefixo">twitch.tv/</label><input id="join-canal" name="canal" type="text" maxlength="200" pattern=".*\S.*" autocomplete="off" autocapitalize="off" spellcheck="false"></span>
-          </span></div>
+          </span>
+          <label class="join-feature"><input type="checkbox" name="destaque" value="sim">
+            <span data-i18n="join_feature">I want a chance to appear in Creator partners and I accept the rules and authorization below.</span></label>
+          <a class="join-rules-link" href="#creator-rules" data-i18n="rules_link">Read the rules</a>
+        </div>
         <label><span data-i18n="join_game">Game</span>
           <select name="jogo">
             <option value="Any game" data-i18n="join_any">Any game</option>
@@ -239,6 +243,33 @@
           <span class="join-ok" data-i18n="join_ok" hidden>Thanks! We'll email you when there's a test for you.</span>
           <span class="join-err" data-i18n="join_err" hidden>Couldn't send. Please try again or email us.</span></p>
       </form>
+      <!-- Regras de "Criadores parceiros" (05/12, pedido do Philippe). Mudou a regra? Mudar também a versão
+           "regras v1" que vai junto da inscrição (fim do script.js), para saber quem aceitou qual versão. -->
+      <details id="creator-rules" class="join-rules">
+        <summary data-i18n="rules_title">Creator partners: rules and authorization</summary>
+        <ul>
+          <li data-i18n="rules_req">To be considered, stream live or publish a video of at least 30 minutes playing one of our games or a game from our partners (Fazay Games).</li>
+          <li data-i18n="rules_how">Sign up with the form above as a streamer or creator and tick the box to get a chance to appear in Creator partners.</li>
+          <li data-i18n="rules_space">Space is limited, so being featured is not guaranteed. Lippe Studios decides who appears, for how long and in what order, and may remove any card at any time without notice.</li>
+          <li data-i18n="rules_auth">By ticking the box, you authorize Lippe Studios LLC to show, free of charge, your name or nickname, platform, channel link, public profile picture and the game you played, as well as short clips or screenshots from your public streams or videos of our games, on this website and on our social media, to promote your channel and our games. This does not involve any payment and does not create any sponsorship, partnership or employment.</li>
+          <li data-i18n="rules_owner">You confirm that the channel you sent is yours or that you manage it. Your email is never shown publicly.</li>
+          <li data-i18n="rules_age">If you are under 18, you confirm that a parent or legal guardian agrees to these rules.</li>
+          <li data-i18n="rules_remove">You can ask us to remove your name and link at any time with the form below. We remove them from this website within 7 days and stop using them in new posts.</li>
+        </ul>
+        <form id="remove-form" class="join-form remove-form" method="post">
+          <h4 data-i18n="remove_title">Remove my channel</h4>
+          <p data-i18n="remove_text">Send the link of the channel you want removed from Creator partners and the email you used to sign up.</p>
+          <label><span data-i18n="remove_channel">Channel link</span>
+            <input name="canal" type="text" required maxlength="200" pattern=".*\S.*" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="https://…"></label>
+          <label><span data-i18n="join_email">Your email</span>
+            <input name="email" type="email" required maxlength="200" autocomplete="email" placeholder="name@example.com"></label>
+          <div class="join-hp" aria-hidden="true" inert><input name="hp_x" type="text" tabindex="-1" autocomplete="off"></div>
+          <button class="btn small ghost" type="submit" data-i18n="remove_send">Request removal</button>
+          <p class="join-msg" role="status" aria-live="polite">
+            <span class="join-ok" data-i18n="remove_ok" hidden>Request received. We'll remove it from this website within 7 days.</span>
+            <span class="join-err" data-i18n="join_err" hidden>Couldn't send. Please try again or email us.</span></p>
+        </form>
+      </details>
       <p class="join-fallback"><span data-i18n="join_fallback">Questions? Email us at</span>
         <a href="mailto:contato@lippestudios.com">contato@lippestudios.com</a></p>
     </div>
@@ -271,6 +302,6 @@
   <span class="vmodal-guard" tabindex="0"></span>
 </div>
 
-<script src="script.js?v=20261205b"></script>
+<script src="script.js?v=20261205c"></script>
 </body>
 </html>
