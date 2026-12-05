@@ -11,7 +11,7 @@
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://lippestudios.com/">
 <meta property="og:site_name" content="Lippe Studios">
-<meta property="og:image" content="https://lippestudios.com/img/og.jpg?v=20261204l">
+<meta property="og:image" content="https://lippestudios.com/img/og.jpg?v=20261205a">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Lippe Studios">
@@ -25,7 +25,7 @@
 </script>
 <link rel="canonical" href="https://lippestudios.com/">
 <link rel="icon" type="image/png" href="img/favicon.png">
-<link rel="stylesheet" href="style.css?v=20261204l">
+<link rel="stylesheet" href="style.css?v=20261205a">
 </head>
 <body>
 
@@ -194,10 +194,20 @@
     </p>
     <p><a class="btn small ghost" href="press/" data-i18n="press_kit">Press kit</a></p>
 
+    <!-- Criadores parceiros (prévia 05/12): a lista fica em criadores.json, um criador por item.
+         Lista vazia = a seção fica escondida. Criador novo = uma linha a mais no criadores.json, sem mexer aqui. -->
+    <div id="creators" class="creators" hidden>
+      <h3 data-i18n="creators_title">Creator partners</h3>
+      <p data-i18n="creators_text">Streamers and creators who played our games. Go check out their channels!</p>
+      <div class="creators-grid"></div>
+      <span class="creators-played" data-i18n="creators_played" hidden>Played</span>
+      <p class="creators-cta"><a href="#join" data-i18n="creators_cta">Want to be featured here? Sign up below.</a></p>
+    </div>
+
     <!-- Streamers e testadores (03/12; desde 04/12 grava no Formulário Google, ver o fim do script.js) -->
     <div id="join" class="join">
       <h3 data-i18n="join_title">Streamers &amp; testers</h3>
-      <p data-i18n="join_text">Play our games before launch. Streamers and creators get early access and a shout-out for their channel on our social media. Players try the games early, share feedback and report any bugs they find.</p>
+      <p data-i18n="join_text">Play our games before launch. Streamers and creators get early access, a spot in our Creator partners section on this site and a shout-out on our social media. Players try the games early, share feedback and report any bugs they find.</p>
       <form id="join-form" class="join-form">
         <label><span data-i18n="join_type">I am</span>
           <select name="tipo">
@@ -261,6 +271,6 @@
   <span class="vmodal-guard" tabindex="0"></span>
 </div>
 
-<script src="script.js?v=20261204l"></script>
+<script src="script.js?v=20261205a"></script>
 </body>
 </html>

@@ -30,7 +30,7 @@ function pickLang() {
 }
 
 function apply(code) {
-  return getJSON(BASE + "lang/" + code + ".json?v=20261204l").then(function (t) {
+  return getJSON(BASE + "lang/" + code + ".json?v=20261205a").then(function (t) {
     var nodes = document.querySelectorAll("[data-i18n]");
     for (var i = 0; i < nodes.length; i++) {
       var v = t[nodes[i].getAttribute("data-i18n")];
@@ -187,7 +187,7 @@ guards[0].addEventListener("focus", function () { lastInside().focus(); });
 guards[1].addEventListener("focus", function () { modal.querySelector(".vmodal-close").focus(); });
 }
 
-getJSON(BASE + "lang/index.json?v=20261204l").then(function (idx) {
+getJSON(BASE + "lang/index.json?v=20261205a").then(function (idx) {
   select.innerHTML = "";
   idx.languages.forEach(function (l) {
     codes.push(l.code);
@@ -283,3 +283,41 @@ if (joinForm) {
     }).then(function () { clearTimeout(limite); enviando = false; sendBtn.removeAttribute("aria-disabled"); });
   });
 }
+
+// Criadores parceiros (prévia 05/12): lê criadores.json e monta um cartão por criador.
+// Formato: [{"nome":"…","plataforma":"twitch|youtube|tiktok|outra","canal":"nome do canal ou https://… se outra","jogo":"Sordim"}]
+// Lista vazia ou arquivo faltando = a seção continua escondida.
+(function () {
+  var box = document.getElementById("creators");
+  if (!box) return;
+  var URLS = { twitch: "https://www.twitch.tv/", youtube: "https://www.youtube.com/@", tiktok: "https://www.tiktok.com/@" };
+  var NOMES = { twitch: "Twitch", youtube: "YouTube", tiktok: "TikTok" };
+  getJSON(BASE + "criadores.json?v=20261205a").then(function (lista) {
+    if (!Array.isArray(lista) || !lista.length) return;
+    var grid = box.querySelector(".creators-grid");
+    var jogou = box.querySelector(".creators-played");
+    lista.forEach(function (c) {
+      var plat = String(c.plataforma || "").toLowerCase();
+      var canal = String(c.canal || "").trim().replace(/^@/, "");
+      var conhecida = Object.prototype.hasOwnProperty.call(URLS, plat);
+      // Endereço completo (https://…) vale para qualquer plataforma; senão, só o nome do canal numa plataforma conhecida.
+      var href = /^https:\/\//.test(canal) ? canal : (conhecida && canal ? URLS[plat] + encodeURIComponent(canal) : "");
+      if (!href || !c.nome) return;
+      var a = document.createElement("a");
+      a.className = "creator-card"; a.href = href; a.target = "_blank"; a.rel = "noopener noreferrer";
+      var p = document.createElement("span"); p.className = "creator-plat " + (conhecida ? plat : "");
+      p.textContent = conhecida ? NOMES[plat] : "Link";
+      var n = document.createElement("strong"); n.className = "creator-name"; n.textContent = c.nome;
+      a.appendChild(p); a.appendChild(n);
+      if (c.jogo) {
+        var g = document.createElement("span"); g.className = "creator-game";
+        var j = document.createElement("span"); j.setAttribute("data-i18n", "creators_played");
+        j.textContent = jogou ? jogou.textContent : "Played";
+        g.appendChild(j); g.appendChild(document.createTextNode(" " + c.jogo));
+        a.appendChild(g);
+      }
+      grid.appendChild(a);
+    });
+    if (grid.children.length) box.hidden = false;
+  }).catch(function () { /* sem lista: seção escondida */ });
+})();

@@ -81,7 +81,7 @@
  "dev_note": "Bạn muốn chơi thử một trong các game này trước khi ra mắt?",
  "dev_note_cta": "Đăng ký tại đây",
  "join_title": "Streamer & người thử nghiệm",
- "join_text": "Chơi game của chúng tôi trước khi ra mắt. Streamer và nhà sáng tạo được truy cập sớm và được giới thiệu kênh trên mạng xã hội của chúng tôi. Người chơi được thử game sớm và giúp chúng tôi bằng góp ý và những lỗi họ tìm thấy.",
+ "join_text": "Chơi game của chúng tôi trước khi ra mắt. Streamer và nhà sáng tạo được truy cập sớm, có chỗ trong mục Nhà sáng tạo đối tác trên trang này và được giới thiệu trên mạng xã hội của chúng tôi. Người chơi được thử game sớm và giúp chúng tôi bằng góp ý và những lỗi họ tìm thấy.",
  "join_type": "Tôi là",
  "join_streamer": "streamer / nhà sáng tạo",
  "join_tester": "người chơi / người thử nghiệm",
@@ -97,5 +97,9 @@
  "join_ok": "Cảm ơn bạn! Chúng tôi sẽ gửi email khi có đợt thử nghiệm dành cho bạn.",
  "join_err": "Không gửi được. Hãy thử lại hoặc gửi email cho chúng tôi.",
  "join_platform": "Nền tảng",
- "join_other": "Khác"
+ "join_other": "Khác",
+ "creators_title": "Nhà sáng tạo đối tác",
+ "creators_text": "Những streamer và nhà sáng tạo đã chơi game của chúng tôi. Ghé thăm kênh của họ nhé!",
+ "creators_played": "Đã chơi",
+ "creators_cta": "Muốn xuất hiện ở đây? Đăng ký bên dưới."
 }

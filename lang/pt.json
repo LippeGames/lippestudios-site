@@ -81,7 +81,7 @@
  "dev_note": "Quer testar um destes jogos antes do lançamento?",
  "dev_note_cta": "Inscreva-se aqui",
  "join_title": "Streamers e testadores",
- "join_text": "Jogue nossos jogos antes do lançamento. Streamers e criadores recebem acesso antecipado e divulgação do canal nas nossas redes. Jogadores testam os jogos antes de todo mundo e nos ajudam com opiniões e os erros que encontrarem.",
+ "join_text": "Jogue nossos jogos antes do lançamento. Streamers e criadores recebem acesso antecipado, um lugar na seção Criadores parceiros deste site e divulgação nas nossas redes. Jogadores testam os jogos antes de todo mundo e nos ajudam com opiniões e os erros que encontrarem.",
  "join_type": "Eu sou",
  "join_streamer": "streamer / criador",
  "join_tester": "jogador / testador",
@@ -97,5 +97,9 @@
  "join_ok": "Obrigado! Vamos te escrever quando tiver um teste para você.",
  "join_err": "Não foi possível enviar. Tente de novo ou escreva para nós.",
  "join_platform": "Plataforma",
- "join_other": "Outra"
+ "join_other": "Outra",
+ "creators_title": "Criadores parceiros",
+ "creators_text": "Streamers e criadores que jogaram nossos jogos. Conheça os canais deles!",
+ "creators_played": "Jogou",
+ "creators_cta": "Quer aparecer aqui? Inscreva-se abaixo."
 }

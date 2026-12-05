@@ -81,7 +81,7 @@
  "dev_note": "Want to try one of these games before launch?",
  "dev_note_cta": "Sign up here",
  "join_title": "Streamers & testers",
- "join_text": "Play our games before launch. Streamers and creators get early access and a shout-out for their channel on our social media. Players try the games early, share feedback and report any bugs they find.",
+ "join_text": "Play our games before launch. Streamers and creators get early access, a spot in our Creator partners section on this site and a shout-out on our social media. Players try the games early, share feedback and report any bugs they find.",
  "join_type": "I am",
  "join_streamer": "a streamer / creator",
  "join_tester": "a player / tester",
@@ -97,5 +97,9 @@
  "join_ok": "Thanks! We'll email you when there's a test for you.",
  "join_err": "Couldn't send. Please try again or email us.",
  "join_platform": "Platform",
- "join_other": "Other"
+ "join_other": "Other",
+ "creators_title": "Creator partners",
+ "creators_text": "Streamers and creators who played our games. Go check out their channels!",
+ "creators_played": "Played",
+ "creators_cta": "Want to be featured here? Sign up below."
 }

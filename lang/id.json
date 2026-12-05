@@ -81,7 +81,7 @@
  "dev_note": "Ingin mencoba salah satu game ini sebelum rilis?",
  "dev_note_cta": "Daftar di sini",
  "join_title": "Streamer & penguji",
- "join_text": "Mainkan game kami sebelum rilis. Streamer dan kreator mendapat akses awal dan kanalnya kami promosikan di media sosial kami. Pemain mencoba game lebih awal dan membantu kami lewat masukan dan bug yang mereka temukan.",
+ "join_text": "Mainkan game kami sebelum rilis. Streamer dan kreator mendapat akses awal, tempat di bagian Kreator Mitra di situs ini, dan promosi di media sosial kami. Pemain mencoba game lebih awal dan membantu kami lewat masukan dan bug yang mereka temukan.",
  "join_type": "Saya",
  "join_streamer": "streamer / kreator",
  "join_tester": "pemain / penguji",
@@ -97,5 +97,9 @@
  "join_ok": "Terima kasih! Kami akan mengirim email saat ada tes untukmu.",
  "join_err": "Gagal mengirim. Coba lagi atau kirim email ke kami.",
  "join_platform": "Platform",
- "join_other": "Lainnya"
+ "join_other": "Lainnya",
+ "creators_title": "Kreator Mitra",
+ "creators_text": "Streamer dan kreator yang sudah memainkan game kami. Kunjungi kanal mereka!",
+ "creators_played": "Memainkan",
+ "creators_cta": "Ingin tampil di sini? Daftar di bawah."
 }

@@ -81,7 +81,7 @@
  "dev_note": "Bu oyunlardan birini çıkmadan önce denemek ister misin?",
  "dev_note_cta": "Buradan kaydol",
  "join_title": "Yayıncılar ve test edenler",
- "join_text": "Oyunlarımızı çıkmadan önce oyna. Yayıncılar ve içerik üreticileri erken erişim alır, kanalları sosyal medyamızda tanıtılır. Oyuncular oyunları herkesten önce dener; görüşleri ve buldukları hatalarla bize yardım eder.",
+ "join_text": "Oyunlarımızı çıkmadan önce oyna. Yayıncılar ve içerik üreticileri erken erişim alır, bu sitedeki İçerik Ortakları bölümünde yer alır ve sosyal medyamızda tanıtılır. Oyuncular oyunları herkesten önce dener; görüşleri ve buldukları hatalarla bize yardım eder.",
  "join_type": "Ben",
  "join_streamer": "yayıncı / içerik üreticisi",
  "join_tester": "oyuncu / test eden",
@@ -97,5 +97,9 @@
  "join_ok": "Teşekkürler! Senin için bir test olduğunda sana yazacağız.",
  "join_err": "Gönderilemedi. Tekrar dene ya da bize yaz.",
  "join_platform": "Platform",
- "join_other": "Diğer"
+ "join_other": "Diğer",
+ "creators_title": "İçerik Ortakları",
+ "creators_text": "Oyunlarımızı oynayan yayıncılar ve içerik üreticileri. Kanallarına göz at!",
+ "creators_played": "Oynadığı oyun:",
+ "creators_cta": "Burada yer almak ister misin? Aşağıdan kaydol."
 }
