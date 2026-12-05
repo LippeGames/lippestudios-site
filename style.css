@@ -1,4 +1,5 @@
 :root{
+  color-scheme:light dark; /* campos, listas e preenchimento automático acompanham o modo escuro */
   --bg:#f6faff; --card:#ffffff; --text:#14213d; --muted:#4d5d7a;
   --accent:#1f5bd8; --accent-ink:#ffffff; --line:#dbe6f7; --gold:#f2b61c;
   --live:#168a4a; --soon:#9a6a00; --chip:#c9d8f2;
@@ -26,8 +27,8 @@ a{color:var(--accent)}
   border-radius:8px;padding:4px 8px;font:600 13px/1.4 system-ui,sans-serif;cursor:pointer;max-width:130px}
 
 .hero{height:min(62vh,56.25vw);min-height:360px;display:flex;align-items:flex-end;justify-content:center;
-  padding:0 16px 28px;background:url("img/hero.jpg?v=20261204h") center/cover;
-  background-image:image-set(url("img/hero.webp?v=20261204h") type("image/webp"),url("img/hero.jpg?v=20261204h") type("image/jpeg"))}
+  padding:0 16px 28px;background:url("img/hero.jpg?v=20261204i") center/cover;
+  background-image:image-set(url("img/hero.webp?v=20261204i") type("image/webp"),url("img/hero.jpg?v=20261204i") type("image/jpeg"))}
 .hero-card{background:rgba(255,255,255,.9);color:#14213d;backdrop-filter:blur(6px);
   border-radius:20px;padding:18px 28px;text-align:center;max-width:520px;
   box-shadow:0 14px 40px rgba(8,25,60,.3)}
@@ -195,8 +196,8 @@ body.no-scroll{overflow:hidden}
 @media (max-width:899.98px){
   .hero{display:block;height:auto;min-height:0;padding:0 0 8px;background:none}
   .hero::before{content:"";display:block;aspect-ratio:4/3;max-height:62vh;width:100%;
-    background:url("img/hero.jpg?v=20261204h") center/cover;
-    background-image:image-set(url("img/hero.webp?v=20261204h") type("image/webp"),url("img/hero.jpg?v=20261204h") type("image/jpeg"))}
+    background:url("img/hero.jpg?v=20261204i") center/cover;
+    background-image:image-set(url("img/hero.webp?v=20261204i") type("image/webp"),url("img/hero.jpg?v=20261204i") type("image/jpeg"))}
   .hero-card{position:relative;margin:-26px auto 0;width:calc(100% - 32px);padding:16px 18px}
   .hero p{font-size:16px}
   #games{padding-top:32px}
@@ -231,7 +232,8 @@ body.no-scroll{overflow:hidden}
 .join p{margin:0 0 14px;color:var(--muted);font-size:15.5px}
 .join-form{display:grid;gap:12px}
 .join-form label{display:grid;gap:4px;font-size:14px;font-weight:600}
-.join-form select,.join-form input{font:inherit;font-size:15px;padding:9px 10px;border:1px solid var(--line);
+.join-form select,.join-form input{font:inherit;font-size:16px; /* 16px: abaixo disso o iPhone dá zoom ao tocar no campo */
+  padding:9px 10px;border:1px solid var(--line);
   border-radius:10px;background:var(--bg);color:var(--text);width:100%}
 /* canal: escolhe a plataforma (Twitch, YouTube, TikTok ou Outra); as três primeiras já trazem o começo do endereço fixo */
 .join-form .join-channel{display:grid;gap:4px;font-size:14px;font-weight:600}
@@ -242,11 +244,11 @@ body.no-scroll{overflow:hidden}
 .join-form .join-canal select{width:auto;flex:none;border:0;border-right:1px solid var(--line);border-radius:10px 0 0 10px;
   background:var(--bg);padding-inline:10px 6px;outline:0;cursor:pointer}
 .join-canal-campo{display:flex;align-items:center;flex:1;min-width:0}
-.join-form .join-prefixo{display:block;padding:0 0 0 10px;color:var(--muted);font-size:15px;white-space:nowrap;cursor:text}
+.join-form .join-prefixo{display:block;padding:0 0 0 10px;color:var(--muted);font-size:16px;white-space:nowrap;cursor:text}
 .join-form .join-prefixo:empty{display:none}
 .join-form .join-prefixo:empty + input{padding-inline-start:10px}
 .join-form .join-canal-campo input{border:0;background:transparent;padding-inline-start:1px;min-width:0;width:100%;outline:0}
-@media (max-width:379.98px){ .join-form .join-prefixo,.join-form .join-canal input,.join-form .join-canal select{font-size:14px} }
+@media (max-width:379.98px){ .join-form .join-prefixo{font-size:14px} }
 .join-form .btn{justify-self:start;border:0;cursor:pointer;font:inherit;font-weight:700}
 .join-form .btn[aria-disabled="true"]{opacity:.6;cursor:progress}
 .join .join-fallback{margin:12px 0 0;font-size:14px}

@@ -30,7 +30,7 @@ function pickLang() {
 }
 
 function apply(code) {
-  return getJSON(BASE + "lang/" + code + ".json?v=20261204h").then(function (t) {
+  return getJSON(BASE + "lang/" + code + ".json?v=20261204i").then(function (t) {
     var nodes = document.querySelectorAll("[data-i18n]");
     for (var i = 0; i < nodes.length; i++) {
       var v = t[nodes[i].getAttribute("data-i18n")];
@@ -187,7 +187,7 @@ guards[0].addEventListener("focus", function () { lastInside().focus(); });
 guards[1].addEventListener("focus", function () { modal.querySelector(".vmodal-close").focus(); });
 }
 
-getJSON(BASE + "lang/index.json?v=20261204h").then(function (idx) {
+getJSON(BASE + "lang/index.json?v=20261204i").then(function (idx) {
   select.innerHTML = "";
   idx.languages.forEach(function (l) {
     codes.push(l.code);
@@ -224,9 +224,10 @@ if (joinForm) {
   // Começo fixo do endereço de cada plataforma: a pessoa só digita o nome do canal.
   var PREFIXOS = { twitch: "twitch.tv/", youtube: "youtube.com/@", tiktok: "tiktok.com/@", outra: "" };
   var redeSel = joinForm.elements.rede, prefixo = joinForm.querySelector(".join-prefixo");
-  // Tela estreita (menos de 380px): mostra só o "@" do YouTube e do TikTok, para sobrar espaço de digitar.
-  // O que vai para o formulário continua com o endereço completo (canalCompleto usa PREFIXOS).
-  var CURTOS = { youtube: "@", tiktok: "@" };
+  // Tela estreita (menos de 380px): mostra só o "@" (Twitch, YouTube e TikTok), para sobrar espaço de digitar.
+  // Num celular dobrado de 280px, "twitch.tv/" deixava uns 30px para o nome (04/12).
+  // O que vai para o formulário continua com o endereço completo (canalCompleto usa PREFIXOS e tira o @).
+  var CURTOS = { twitch: "@", youtube: "@", tiktok: "@" };
   var estreita = window.matchMedia("(max-width: 379.98px)");
   var syncRede = function () {
     var r = redeSel.value;
