@@ -29,8 +29,8 @@ a{color:var(--accent)}
 @media (pointer:coarse){ #lang{font-size:16px} }
 
 .hero{height:min(62vh,56.25vw);min-height:360px;display:flex;align-items:flex-end;justify-content:center;
-  padding:0 16px 28px;background:url("img/hero.jpg?v=20261204j") center/cover;
-  background-image:image-set(url("img/hero.webp?v=20261204j") type("image/webp"),url("img/hero.jpg?v=20261204j") type("image/jpeg"))}
+  padding:0 16px 28px;background:url("img/hero.jpg?v=20261204l") center/cover;
+  background-image:image-set(url("img/hero.webp?v=20261204l") type("image/webp"),url("img/hero.jpg?v=20261204l") type("image/jpeg"))}
 .hero-card{background:rgba(255,255,255,.9);color:#14213d;backdrop-filter:blur(6px);
   border-radius:20px;padding:18px 28px;text-align:center;max-width:520px;
   box-shadow:0 14px 40px rgba(8,25,60,.3)}
@@ -50,7 +50,7 @@ a{color:var(--accent)}
 .card h3 small{display:block;font-size:13px;font-weight:600;color:var(--muted)}
 h2{font-size:clamp(26px,4vw,36px);margin:0 0 24px;letter-spacing:-.3px}
 
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:24px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(290px,100%),1fr));gap:24px} /* min(): em tela menor que o cartão, ele encolhe em vez de vazar */
 .card{background:var(--card);border:1px solid var(--line);border-radius:18px;overflow:hidden;
   display:flex;flex-direction:column;box-shadow:0 6px 24px rgba(20,40,90,.07)}
 .card img{width:100%;aspect-ratio:16/9;object-fit:cover}
@@ -125,6 +125,9 @@ body.no-scroll{overflow:hidden}
   .hero-card{padding:24px 20px}
   .wrap{padding:48px 16px}
 }
+@media (max-width:379.98px){ /* celular bem pequeno (iPhone SE antigo, celular dobrado): o topo cabe na tela */
+  .nav{padding-inline:12px;gap:8px} .nav nav{gap:8px} .nav nav a{font-size:13px} #lang{max-width:96px;padding-inline:6px}
+}
 
 /* No computador a capa é mais baixa (03/12: o começo de "Publicados" aparece já na
    primeira tela) e as seções dos jogos têm a altura do que levam, sem tela inteira
@@ -164,10 +167,11 @@ body.no-scroll{overflow:hidden}
 .press h1{font-size:clamp(30px,5vw,44px);margin:0 0 10px}
 .press section{margin-top:44px}
 .press-intro{color:var(--muted);font-size:18px;max-width:760px}
-.facts{display:grid;grid-template-columns:max-content 1fr;gap:6px 20px;margin:0}
+.facts{display:grid;grid-template-columns:minmax(0,max-content) minmax(0,1fr);gap:6px 20px;margin:0}
 .facts dt{font-weight:700}
-.facts dd{margin:0;color:var(--muted)}
-.logos{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:20px}
+.facts dd{margin:0;color:var(--muted);overflow-wrap:anywhere} /* e-mail e endereços longos quebram a linha em vez de empurrar a página */
+@media (max-width:479.98px){ .facts{grid-template-columns:minmax(0,1fr);gap:2px} .facts dd{margin-bottom:10px} } /* celular: rótulo em cima, valor embaixo */
+.logos{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(220px,100%),1fr));gap:20px}
 .logo-box{margin:0;border:1px solid var(--line);border-radius:16px;padding:18px;text-align:center}
 .logo-box img{height:160px;width:auto;margin:0 auto 12px;object-fit:contain}
 .logo-box.light{background:#fff;color:#14213d}
@@ -200,8 +204,8 @@ body.no-scroll{overflow:hidden}
 @media (max-width:899.98px){
   .hero{display:block;height:auto;min-height:0;padding:0 0 8px;background:none}
   .hero::before{content:"";display:block;aspect-ratio:4/3;max-height:62vh;width:100%;
-    background:url("img/hero.jpg?v=20261204j") center/cover;
-    background-image:image-set(url("img/hero.webp?v=20261204j") type("image/webp"),url("img/hero.jpg?v=20261204j") type("image/jpeg"))}
+    background:url("img/hero.jpg?v=20261204l") center/cover;
+    background-image:image-set(url("img/hero.webp?v=20261204l") type("image/webp"),url("img/hero.jpg?v=20261204l") type("image/jpeg"))}
   .hero-card{position:relative;margin:-26px auto 0;width:calc(100% - 32px);padding:16px 18px}
   .hero p{font-size:16px}
   #games{padding-top:32px}
