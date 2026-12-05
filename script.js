@@ -30,7 +30,7 @@ function pickLang() {
 }
 
 function apply(code) {
-  return getJSON(BASE + "lang/" + code + ".json?v=20261205a").then(function (t) {
+  return getJSON(BASE + "lang/" + code + ".json?v=20261205b").then(function (t) {
     var nodes = document.querySelectorAll("[data-i18n]");
     for (var i = 0; i < nodes.length; i++) {
       var v = t[nodes[i].getAttribute("data-i18n")];
@@ -187,7 +187,7 @@ guards[0].addEventListener("focus", function () { lastInside().focus(); });
 guards[1].addEventListener("focus", function () { modal.querySelector(".vmodal-close").focus(); });
 }
 
-getJSON(BASE + "lang/index.json?v=20261205a").then(function (idx) {
+getJSON(BASE + "lang/index.json?v=20261205b").then(function (idx) {
   select.innerHTML = "";
   idx.languages.forEach(function (l) {
     codes.push(l.code);
@@ -292,7 +292,11 @@ if (joinForm) {
   if (!box) return;
   var URLS = { twitch: "https://www.twitch.tv/", youtube: "https://www.youtube.com/@", tiktok: "https://www.tiktok.com/@" };
   var NOMES = { twitch: "Twitch", youtube: "YouTube", tiktok: "TikTok" };
-  getJSON(BASE + "criadores.json?v=20261205a").then(function (lista) {
+  // cache "no-cache": o navegador sempre confere se a lista mudou (criador novo aparece na hora, sem trocar o ?v=).
+  fetch(BASE + "criadores.json", { cache: "no-cache" }).then(function (r) {
+    if (!r.ok) throw new Error("criadores.json");
+    return r.json();
+  }).then(function (lista) {
     if (!Array.isArray(lista) || !lista.length) return;
     var grid = box.querySelector(".creators-grid");
     var jogou = box.querySelector(".creators-played");
