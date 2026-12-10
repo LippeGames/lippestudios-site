@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<!--
+  lippestudios.com/milim (10/12/2026, escolha do Philippe: 6.a).
+  O link que vai no resultado compartilhado: quem recebe pode ter Android ou
+  iPhone. Esta pagina manda cada um para a sua loja; no computador mostra os
+  dois botoes. Copia guardada no projeto Milim (site_lippestudios/milim/);
+  a publicada fica no repositorio LippeGames/lippestudios-site.
+-->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Milim · Lippe Studios</title>
+<meta name="description" content="Milim, a daily word game in English, Portuguese, Spanish, Turkish and Chinese. Free on Google Play and the App Store.">
+<link rel="canonical" href="https://lippestudios.com/milim/">
+<style>
+  body { margin: 0; min-height: 100vh; display: flex; align-items: center; justify-content: center;
+         background: #0b1a4a; color: #fff; font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; text-align: center; }
+  main { padding: 24px; max-width: 420px; }
+  h1 { color: #ffd23f; font-size: 2.4rem; margin: 0 0 8px; }
+  p { margin: 0 0 24px; line-height: 1.4; }
+  a.botao { display: block; margin: 12px 0; padding: 14px 18px; border-radius: 999px; background: #2ecc40;
+            color: #fff; font-weight: 700; text-decoration: none; }
+  a.botao.secundario { background: transparent; border: 2px solid #fff; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Milim</h1>
+  <p id="texto">A daily word game. Free on Android and iPhone.</p>
+  <a class="botao" id="play" href="https://play.google.com/store/apps/details?id=com.lippegames.milim">GET IT ON GOOGLE PLAY</a>
+  <a class="botao" id="apple" href="https://apps.apple.com/app/id6843498791">DOWNLOAD ON THE APP STORE</a>
+  <a class="botao secundario" href="https://lippestudios.com/">Lippe Studios</a>
+</main>
+<script>
+(function () {
+  var ua = navigator.userAgent;
+  var iphone = /iPhone|iPad|iPod/.test(ua) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+  var android = /Android/i.test(ua);
+  var destino = iphone ? document.getElementById('apple').href : android ? document.getElementById('play').href : null;
+  if (destino) window.location.replace(destino);
+  var pt = /^pt/i.test(navigator.language || '');
+  if (pt) document.getElementById('texto').textContent = 'Um jogo de palavras por dia. Grátis no Android e no iPhone.';
+})();
+</script>
+</body>
+</html>
