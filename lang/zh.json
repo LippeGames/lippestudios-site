@@ -117,5 +117,6 @@
  "remove_send": "申请移除",
  "remove_ok": "已收到申请。我们会在 7 天内将其从本网站移除。",
  "rules_age": "如果你未满 18 岁，即表示你确认父母或法定监护人同意这些规则。",
- "rules_link": "阅读规则"
+ "rules_link": "阅读规则",
+ "privacy_site": "网站"
 }

@@ -117,5 +117,6 @@
  "remove_send": "Kaldırılmasını iste",
  "remove_ok": "İsteğin alındı. 7 gün içinde bu siteden kaldıracağız.",
  "rules_age": "18 yaşından küçüksen, bir ebeveynin veya yasal vasinin bu kuralları kabul ettiğini onaylarsın.",
- "rules_link": "Kuralları oku"
+ "rules_link": "Kuralları oku",
+ "privacy_site": "Web sitesi"
 }

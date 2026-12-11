@@ -117,5 +117,6 @@
  "remove_send": "Pedir retiro",
  "remove_ok": "Solicitud recibida. Lo retiraremos de este sitio en un plazo de 7 días.",
  "rules_age": "Si tienes menos de 18 años, confirmas que tu padre, madre o tutor legal está de acuerdo con estas reglas.",
- "rules_link": "Leer las reglas"
+ "rules_link": "Leer las reglas",
+ "privacy_site": "Sitio web"
 }

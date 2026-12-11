@@ -117,5 +117,6 @@
  "remove_send": "Entfernung anfordern",
  "remove_ok": "Anfrage erhalten. Wir entfernen ihn innerhalb von 7 Tagen von dieser Website.",
  "rules_age": "Wenn du unter 18 bist, bestätigst du, dass ein Elternteil oder Erziehungsberechtigter diesen Regeln zustimmt.",
- "rules_link": "Regeln lesen"
+ "rules_link": "Regeln lesen",
+ "privacy_site": "Website"
 }

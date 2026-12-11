@@ -11,6 +11,9 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 LANGS = ["en", "pt", "es", "fr", "de", "ru", "tr", "id", "vi", "hi", "ar", "ja", "ko", "zh"]
 
 NOVOS = {
+    # 11/12: link da política de privacidade do próprio site (privacy/), no rodapé ao lado das dos jogos
+    "privacy_site": ["Website", "Site", "Sitio web", "Site web", "Website", "Сайт", "Web sitesi", "Situs web",
+                     "Trang web", "वेबसाइट", "الموقع", "ウェブサイト", "웹사이트", "网站"],
     # 04/12: plataforma do canal (Twitch / YouTube / Outra) no formulário de streamers
     "join_platform": ["Platform", "Plataforma", "Plataforma", "Plateforme", "Plattform", "Платформа", "Platform",
                       "Platform", "Nền tảng", "प्लेटफ़ॉर्म", "المنصة", "プラットフォーム", "플랫폼", "平台"],

@@ -117,5 +117,6 @@
  "remove_send": "Request removal",
  "remove_ok": "Request received. We'll remove it from this website within 7 days.",
  "rules_age": "If you are under 18, you confirm that a parent or legal guardian agrees to these rules.",
- "rules_link": "Read the rules"
+ "rules_link": "Read the rules",
+ "privacy_site": "Website"
 }
