@@ -377,7 +377,7 @@ NOVOS = {
 COPIAR = {"bonkatraz_tag": "sordim_tag", "truco_tag": "milim_tag"}
 
 # Selo de jogo de celular em desenvolvimento: o do Sordim com a plataforma trocada
-SELO_CELULAR = ["jellumble_tag", "domiboom_tag", "sunhalt_tag"]
+SELO_CELULAR = ["sunhalt_tag"]  # Jellumble e Domiboom sairam em 24/12: ja publicados
 
 REMOVER =["about_p2", "chip_arena5"]  # texto dos nomes em hebraico: saiu do site em 27/11
 
