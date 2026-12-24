@@ -118,5 +118,16 @@
  "remove_ok": "Request received. We'll remove it from this website within 7 days.",
  "rules_age": "If you are under 18, you confirm that a parent or legal guardian agrees to these rules.",
  "rules_link": "Read the rules",
- "privacy_site": "Website"
+ "privacy_site": "Website",
+ "jellumble_text": "Swipe and the whole box tips over: the jellies slide, and matching ones that touch merge into a bigger one. Plan the tumble and set off chain reactions.",
+ "domiboom_text": "Start with a single tap: pick the right piece and set off a chain reaction of dominoes, bombs and rockets that clears the whole board. Later on, timing matters too.",
+ "sunhalt_text": "The sun stopped in the sky, and now it trembles. Lead one of three peoples in short strategy matches where the line between day and night moves across the map and changes who has the edge.",
+ "about_jellumble": "a puzzle where the whole box tips over and the jellies merge.",
+ "about_domiboom": "a puzzle where the right tap sets off a chain reaction.",
+ "about_sunhalt": "pocket strategy where day and night move across the map.",
+ "chip_puzzle": "Puzzle",
+ "chip_strategy": "Strategy",
+ "jellumble_tag": "In development · Android · iPhone",
+ "domiboom_tag": "In development · Android · iPhone",
+ "sunhalt_tag": "In development · Android · iPhone"
 }

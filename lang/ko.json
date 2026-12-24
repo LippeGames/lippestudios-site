@@ -118,5 +118,16 @@
  "remove_ok": "요청이 접수되었습니다. 7일 이내에 이 사이트에서 삭제하겠습니다.",
  "rules_age": "만 18세 미만이라면 부모님 또는 법정 보호자가 이 규칙에 동의했음을 확인합니다.",
  "rules_link": "규칙 읽기",
- "privacy_site": "웹사이트"
+ "privacy_site": "웹사이트",
+ "jellumble_text": "화면을 밀면 상자가 통째로 기울어요. 젤리가 미끄러지고, 같은 젤리끼리 닿으면 더 큰 젤리로 합쳐집니다. 기울일 방향을 계획해 연쇄 반응을 일으켜 보세요.",
+ "domiboom_text": "처음엔 단 한 번의 터치. 알맞은 조각을 골라 도미노, 폭탄, 로켓의 연쇄 반응으로 판을 모두 비우세요. 나중에는 터치하는 타이밍도 중요해집니다.",
+ "sunhalt_text": "하늘에 멈춰 선 태양이 이제 흔들리기 시작했습니다. 세 종족 중 하나를 이끌고 짧은 전략 전투를 벌이세요. 낮과 밤의 경계가 지도를 가로지르며 유리한 쪽을 바꿉니다.",
+ "about_jellumble": "상자를 통째로 기울여 젤리를 합치는 퍼즐.",
+ "about_domiboom": "알맞은 터치 한 번이 연쇄 반응을 일으키는 퍼즐.",
+ "about_sunhalt": "낮과 밤이 지도를 가로지르는 주머니 속 전략 게임.",
+ "chip_puzzle": "퍼즐",
+ "chip_strategy": "전략",
+ "jellumble_tag": "개발 중 · Android · iPhone",
+ "domiboom_tag": "개발 중 · Android · iPhone",
+ "sunhalt_tag": "개발 중 · Android · iPhone"
 }

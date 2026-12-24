@@ -118,5 +118,16 @@
  "remove_ok": "Anfrage erhalten. Wir entfernen ihn innerhalb von 7 Tagen von dieser Website.",
  "rules_age": "Wenn du unter 18 bist, bestätigst du, dass ein Elternteil oder Erziehungsberechtigter diesen Regeln zustimmt.",
  "rules_link": "Regeln lesen",
- "privacy_site": "Website"
+ "privacy_site": "Website",
+ "jellumble_text": "Wische, und die ganze Kiste kippt: Die Gelees rutschen, und gleiche, die sich berühren, verschmelzen zu einem größeren. Plane das Kippen und löse Kettenreaktionen aus.",
+ "domiboom_text": "Beginne mit einem einzigen Tipp: Wähle das richtige Teil und löse eine Kettenreaktion aus Dominosteinen, Bomben und Raketen aus, die das ganze Feld räumt. Später zählt auch der richtige Moment.",
+ "sunhalt_text": "Die Sonne blieb am Himmel stehen, und nun bebt sie. Führe eines von drei Völkern in kurzen Strategiepartien, in denen die Grenze zwischen Tag und Nacht über die Karte wandert und den Vorteil verschiebt.",
+ "about_jellumble": "ein Puzzle, bei dem die ganze Kiste kippt und die Gelees verschmelzen.",
+ "about_domiboom": "ein Puzzle, bei dem der richtige Tipp eine Kettenreaktion auslöst.",
+ "about_sunhalt": "Strategie für unterwegs, bei der Tag und Nacht über die Karte wandern.",
+ "chip_puzzle": "Puzzle",
+ "chip_strategy": "Strategie",
+ "jellumble_tag": "In Entwicklung · Android · iPhone",
+ "domiboom_tag": "In Entwicklung · Android · iPhone",
+ "sunhalt_tag": "In Entwicklung · Android · iPhone"
 }

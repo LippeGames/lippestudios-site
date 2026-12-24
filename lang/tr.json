@@ -118,5 +118,16 @@
  "remove_ok": "İsteğin alındı. 7 gün içinde bu siteden kaldıracağız.",
  "rules_age": "18 yaşından küçüksen, bir ebeveynin veya yasal vasinin bu kuralları kabul ettiğini onaylarsın.",
  "rules_link": "Kuralları oku",
- "privacy_site": "Web sitesi"
+ "privacy_site": "Web sitesi",
+ "jellumble_text": "Parmağını kaydır, bütün kutu devrilsin: jöleler kayar, birbirine değen aynı jöleler birleşip büyür. Devrilmeyi planla, zincirleme tepkimeler başlat.",
+ "domiboom_text": "Tek dokunuşla başla: doğru parçayı seç; domino, bomba ve roketlerden oluşan zincirleme tepkimeyle tüm tahtayı temizle. İleride zamanlama da önem kazanır.",
+ "sunhalt_text": "Güneş gökyüzünde durdu, şimdi ise titriyor. Üç halktan birini yönet; kısa strateji maçlarında gündüzle gece arasındaki çizgi haritada ilerler ve üstünlüğü değiştirir.",
+ "about_jellumble": "bütün kutunun devrildiği ve jölelerin birleştiği bir bulmaca.",
+ "about_domiboom": "doğru dokunuşun zincirleme tepkime başlattığı bir bulmaca.",
+ "about_sunhalt": "gündüzle gecenin haritada ilerlediği cep boyu bir strateji.",
+ "chip_puzzle": "Bulmaca",
+ "chip_strategy": "Strateji",
+ "jellumble_tag": "Geliştiriliyor · Android · iPhone",
+ "domiboom_tag": "Geliştiriliyor · Android · iPhone",
+ "sunhalt_tag": "Geliştiriliyor · Android · iPhone"
 }

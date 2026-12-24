@@ -118,5 +118,16 @@
  "remove_ok": "Pedido recebido. Retiramos deste site em até 7 dias.",
  "rules_age": "Se você tem menos de 18 anos, confirma que seu pai, mãe ou responsável legal concorda com estas regras.",
  "rules_link": "Ler as regras",
- "privacy_site": "Site"
+ "privacy_site": "Site",
+ "jellumble_text": "Deslize o dedo e a caixa inteira tomba: as gelatinas escorregam, e as iguais que se encostam viram uma maior. Planeje o tombo e faça reações em cadeia.",
+ "domiboom_text": "Comece com um toque só: escolha a peça certa e solte uma reação em cadeia de dominós, bombas e foguetes que limpa o tabuleiro inteiro. Mais adiante, a hora do toque também conta.",
+ "sunhalt_text": "O sol parou no céu e agora começou a tremer. Comande um de três povos em partidas curtas de estratégia, em que a linha entre o dia e a noite anda pelo mapa e muda quem está em vantagem.",
+ "about_jellumble": "um quebra-cabeça em que a caixa inteira tomba e as gelatinas se juntam.",
+ "about_domiboom": "um quebra-cabeça em que o toque certo solta uma reação em cadeia.",
+ "about_sunhalt": "estratégia de bolso em que o dia e a noite andam pelo mapa.",
+ "chip_puzzle": "Quebra-cabeça",
+ "chip_strategy": "Estratégia",
+ "jellumble_tag": "Em desenvolvimento · Android · iPhone",
+ "domiboom_tag": "Em desenvolvimento · Android · iPhone",
+ "sunhalt_tag": "Em desenvolvimento · Android · iPhone"
 }

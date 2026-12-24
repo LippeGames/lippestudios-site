@@ -118,5 +118,16 @@
  "remove_ok": "已收到申请。我们会在 7 天内将其从本网站移除。",
  "rules_age": "如果你未满 18 岁，即表示你确认父母或法定监护人同意这些规则。",
  "rules_link": "阅读规则",
- "privacy_site": "网站"
+ "privacy_site": "网站",
+ "jellumble_text": "手指一划，整个盒子随之倾倒：果冻滑动，相同的果冻碰到一起就会合成更大的一个。计划好每次倾倒，引发连锁反应。",
+ "domiboom_text": "从一次点击开始：选对一块，引发多米诺、炸弹和火箭的连锁反应，清空整个棋盘。往后，点击的时机也很关键。",
+ "sunhalt_text": "太阳停在空中，如今开始颤动。在短局策略对战中率领三个民族之一；昼夜的分界线在地图上移动，优势也随之易手。",
+ "about_jellumble": "整个盒子倾倒、果冻相互合成的益智游戏。",
+ "about_domiboom": "点对一下就能引发连锁反应的益智游戏。",
+ "about_sunhalt": "昼夜在地图上移动的口袋策略游戏。",
+ "chip_puzzle": "益智",
+ "chip_strategy": "策略",
+ "jellumble_tag": "开发中 · Android · iPhone",
+ "domiboom_tag": "开发中 · Android · iPhone",
+ "sunhalt_tag": "开发中 · Android · iPhone"
 }

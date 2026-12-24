@@ -118,5 +118,16 @@
  "remove_ok": "Đã nhận yêu cầu. Chúng tôi sẽ gỡ khỏi trang này trong vòng 7 ngày.",
  "rules_age": "Nếu bạn dưới 18 tuổi, bạn xác nhận rằng cha mẹ hoặc người giám hộ hợp pháp đồng ý với các quy định này.",
  "rules_link": "Đọc quy định",
- "privacy_site": "Trang web"
+ "privacy_site": "Trang web",
+ "jellumble_text": "Vuốt một cái là cả chiếc hộp nghiêng đổ: thạch trượt đi, những viên giống nhau chạm vào nhau sẽ nhập thành viên lớn hơn. Hãy tính trước cú nghiêng và tạo phản ứng dây chuyền.",
+ "domiboom_text": "Bắt đầu chỉ với một chạm: chọn đúng quân và kích hoạt phản ứng dây chuyền gồm domino, bom và tên lửa để dọn sạch cả bàn. Về sau, thời điểm chạm cũng rất quan trọng.",
+ "sunhalt_text": "Mặt trời đã dừng lại trên bầu trời, và giờ nó đang rung chuyển. Hãy dẫn dắt một trong ba tộc người qua những trận chiến thuật ngắn, nơi ranh giới ngày và đêm di chuyển trên bản đồ và làm thay đổi lợi thế.",
+ "about_jellumble": "trò giải đố nơi cả chiếc hộp nghiêng đổ và các viên thạch nhập lại.",
+ "about_domiboom": "trò giải đố nơi một chạm đúng tạo nên phản ứng dây chuyền.",
+ "about_sunhalt": "game chiến thuật bỏ túi nơi ngày và đêm di chuyển trên bản đồ.",
+ "chip_puzzle": "Giải đố",
+ "chip_strategy": "Chiến thuật",
+ "jellumble_tag": "Đang phát triển · Android · iPhone",
+ "domiboom_tag": "Đang phát triển · Android · iPhone",
+ "sunhalt_tag": "Đang phát triển · Android · iPhone"
 }

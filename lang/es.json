@@ -118,5 +118,16 @@
  "remove_ok": "Solicitud recibida. Lo retiraremos de este sitio en un plazo de 7 días.",
  "rules_age": "Si tienes menos de 18 años, confirmas que tu padre, madre o tutor legal está de acuerdo con estas reglas.",
  "rules_link": "Leer las reglas",
- "privacy_site": "Sitio web"
+ "privacy_site": "Sitio web",
+ "jellumble_text": "Desliza el dedo y toda la caja se inclina: las gelatinas resbalan y las iguales que se tocan se unen en una más grande. Planea el vuelco y provoca reacciones en cadena.",
+ "domiboom_text": "Empieza con un solo toque: elige la pieza correcta y desata una reacción en cadena de dominós, bombas y cohetes que limpia todo el tablero. Más adelante, el momento también cuenta.",
+ "sunhalt_text": "El sol se detuvo en el cielo y ahora tiembla. Dirige a uno de tres pueblos en partidas cortas de estrategia, donde la línea entre el día y la noche recorre el mapa y cambia quién tiene la ventaja.",
+ "about_jellumble": "un rompecabezas donde toda la caja se inclina y las gelatinas se unen.",
+ "about_domiboom": "un rompecabezas donde el toque justo desata una reacción en cadena.",
+ "about_sunhalt": "estrategia de bolsillo donde el día y la noche recorren el mapa.",
+ "chip_puzzle": "Rompecabezas",
+ "chip_strategy": "Estrategia",
+ "jellumble_tag": "En desarrollo · Android · iPhone",
+ "domiboom_tag": "En desarrollo · Android · iPhone",
+ "sunhalt_tag": "En desarrollo · Android · iPhone"
 }

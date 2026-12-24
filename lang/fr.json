@@ -118,5 +118,16 @@
  "remove_ok": "Demande reçue. Nous le retirerons de ce site sous 7 jours.",
  "rules_age": "Si vous avez moins de 18 ans, vous confirmez qu'un parent ou tuteur légal accepte ces règles.",
  "rules_link": "Lire les règles",
- "privacy_site": "Site web"
+ "privacy_site": "Site web",
+ "jellumble_text": "Glissez le doigt et toute la boîte bascule : les gelées glissent, et les gelées identiques qui se touchent fusionnent en une plus grosse. Préparez la bascule et déclenchez des réactions en chaîne.",
+ "domiboom_text": "Commencez par une seule touche : choisissez la bonne pièce et déclenchez une réaction en chaîne de dominos, de bombes et de fusées qui vide tout le plateau. Plus loin, le bon moment compte aussi.",
+ "sunhalt_text": "Le soleil s'est arrêté dans le ciel, et voilà qu'il tremble. Menez l'un des trois peuples dans de courtes parties de stratégie où la frontière entre le jour et la nuit traverse la carte et fait changer l'avantage de camp.",
+ "about_jellumble": "un puzzle où toute la boîte bascule et où les gelées fusionnent.",
+ "about_domiboom": "un puzzle où la bonne touche déclenche une réaction en chaîne.",
+ "about_sunhalt": "de la stratégie de poche où le jour et la nuit traversent la carte.",
+ "chip_puzzle": "Puzzle",
+ "chip_strategy": "Stratégie",
+ "jellumble_tag": "En développement · Android · iPhone",
+ "domiboom_tag": "En développement · Android · iPhone",
+ "sunhalt_tag": "En développement · Android · iPhone"
 }

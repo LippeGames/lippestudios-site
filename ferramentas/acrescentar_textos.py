@@ -316,10 +316,64 @@ NOVOS = {
     "remove_ok": ["Request received. We'll remove it from this website within 7 days.", "Pedido recebido. Retiramos deste site em até 7 dias.", "Solicitud recibida. Lo retiraremos de este sitio en un plazo de 7 días.", "Demande reçue. Nous le retirerons de ce site sous 7 jours.", "Anfrage erhalten. Wir entfernen ihn innerhalb von 7 Tagen von dieser Website.", "Запрос получен. Мы уберём его с этого сайта в течение 7 дней.", "İsteğin alındı. 7 gün içinde bu siteden kaldıracağız.", "Permintaan diterima. Kami akan menghapusnya dari situs ini dalam 7 hari.", "Đã nhận yêu cầu. Chúng tôi sẽ gỡ khỏi trang này trong vòng 7 ngày.", "अनुरोध मिल गया। हम 7 दिनों के भीतर इसे इस वेबसाइट से हटा देंगे।", "تم استلام الطلب. سنزيلها من هذا الموقع خلال 7 أيام.", "依頼を受け付けました。7日以内にこのサイトから削除します。", "요청이 접수되었습니다. 7일 이내에 이 사이트에서 삭제하겠습니다.", "已收到申请。我们会在 7 天内将其从本网站移除。"],
     "rules_age": ["If you are under 18, you confirm that a parent or legal guardian agrees to these rules.", "Se você tem menos de 18 anos, confirma que seu pai, mãe ou responsável legal concorda com estas regras.", "Si tienes menos de 18 años, confirmas que tu padre, madre o tutor legal está de acuerdo con estas reglas.", "Si vous avez moins de 18 ans, vous confirmez qu'un parent ou tuteur légal accepte ces règles.", "Wenn du unter 18 bist, bestätigst du, dass ein Elternteil oder Erziehungsberechtigter diesen Regeln zustimmt.", "Если вам меньше 18 лет, вы подтверждаете, что родитель или законный опекун согласен с этими правилами.", "18 yaşından küçüksen, bir ebeveynin veya yasal vasinin bu kuralları kabul ettiğini onaylarsın.", "Jika usiamu di bawah 18 tahun, kamu menyatakan bahwa orang tua atau wali sah menyetujui aturan ini.", "Nếu bạn dưới 18 tuổi, bạn xác nhận rằng cha mẹ hoặc người giám hộ hợp pháp đồng ý với các quy định này.", "अगर आपकी उम्र 18 साल से कम है, तो आप पुष्टि करते हैं कि आपके माता-पिता या कानूनी अभिभावक इन नियमों से सहमत हैं।", "إذا كان عمرك أقل من 18 عامًا، فأنت تؤكد أن أحد والديك أو وليّك القانوني يوافق على هذه القواعد.", "18歳未満の場合は、保護者または法定後見人がこのルールに同意していることを確認したものとします。", "만 18세 미만이라면 부모님 또는 법정 보호자가 이 규칙에 동의했음을 확인합니다.", "如果你未满 18 岁，即表示你确认父母或法定监护人同意这些规则。"],
     "rules_link": ["Read the rules", "Ler as regras", "Leer las reglas", "Lire les règles", "Regeln lesen", "Читать правила", "Kuralları oku", "Baca aturan", "Đọc quy định", "नियम पढ़ें", "اقرأ القواعد", "ルールを読む", "규칙 읽기", "阅读规则"],
+    # 23/12: Jellumble, Domiboom e Sunhalt (jogos novos de celular, pedido do Philippe). Textos tirados dos GDDs.
+    "jellumble_text": [
+        "Swipe and the whole box tips over: the jellies slide, and matching ones that touch merge into a bigger one. Plan the tumble and set off chain reactions.",
+        "Deslize o dedo e a caixa inteira tomba: as gelatinas escorregam, e as iguais que se encostam viram uma maior. Planeje o tombo e faça reações em cadeia.",
+        "Desliza el dedo y toda la caja se inclina: las gelatinas resbalan y las iguales que se tocan se unen en una más grande. Planea el vuelco y provoca reacciones en cadena.",
+        "Glissez le doigt et toute la boîte bascule : les gelées glissent, et les gelées identiques qui se touchent fusionnent en une plus grosse. Préparez la bascule et déclenchez des réactions en chaîne.",
+        "Wische, und die ganze Kiste kippt: Die Gelees rutschen, und gleiche, die sich berühren, verschmelzen zu einem größeren. Plane das Kippen und löse Kettenreaktionen aus.",
+        "Проведите пальцем — и вся коробка опрокинется: желейки скользят, а одинаковые, коснувшись, сливаются в одну побольше. Продумывайте наклон и запускайте цепные реакции.",
+        "Parmağını kaydır, bütün kutu devrilsin: jöleler kayar, birbirine değen aynı jöleler birleşip büyür. Devrilmeyi planla, zincirleme tepkimeler başlat.",
+        "Geser jarimu dan seluruh kotak pun miring: jeli-jeli meluncur, dan yang sama akan menyatu menjadi lebih besar saat bersentuhan. Rencanakan kemiringannya dan ciptakan reaksi berantai.",
+        "Vuốt một cái là cả chiếc hộp nghiêng đổ: thạch trượt đi, những viên giống nhau chạm vào nhau sẽ nhập thành viên lớn hơn. Hãy tính trước cú nghiêng và tạo phản ứng dây chuyền.",
+        "उँगली फेरें और पूरा डिब्बा लुढ़क जाए: जेली फिसलती हैं, और छूने वाली एक जैसी जेली मिलकर बड़ी बन जाती हैं। चाल सोचकर चलें और चेन रिएक्शन बनाएँ।",
+        "مرّر إصبعك فينقلب الصندوق كله: تنزلق قطع الهلام، وتندمج المتشابهة المتلامسة في قطعة أكبر. خطّط للميلان وأطلق تفاعلات متسلسلة.",
+        "スワイプすると箱ごとごろんと傾き、ゼリーがすべります。同じゼリーがくっつくと、合体して大きなゼリーに。傾け方を考えて連鎖を起こそう。",
+        "화면을 밀면 상자가 통째로 기울어요. 젤리가 미끄러지고, 같은 젤리끼리 닿으면 더 큰 젤리로 합쳐집니다. 기울일 방향을 계획해 연쇄 반응을 일으켜 보세요.",
+        "手指一划，整个盒子随之倾倒：果冻滑动，相同的果冻碰到一起就会合成更大的一个。计划好每次倾倒，引发连锁反应。"],
+    "domiboom_text": [
+        "Start with a single tap: pick the right piece and set off a chain reaction of dominoes, bombs and rockets that clears the whole board. Later on, timing matters too.",
+        "Comece com um toque só: escolha a peça certa e solte uma reação em cadeia de dominós, bombas e foguetes que limpa o tabuleiro inteiro. Mais adiante, a hora do toque também conta.",
+        "Empieza con un solo toque: elige la pieza correcta y desata una reacción en cadena de dominós, bombas y cohetes que limpia todo el tablero. Más adelante, el momento también cuenta.",
+        "Commencez par une seule touche : choisissez la bonne pièce et déclenchez une réaction en chaîne de dominos, de bombes et de fusées qui vide tout le plateau. Plus loin, le bon moment compte aussi.",
+        "Beginne mit einem einzigen Tipp: Wähle das richtige Teil und löse eine Kettenreaktion aus Dominosteinen, Bomben und Raketen aus, die das ganze Feld räumt. Später zählt auch der richtige Moment.",
+        "Начните с одного касания: выберите нужную фишку и запустите цепную реакцию из домино, бомб и ракет, которая очистит всё поле. Дальше важен будет и момент касания.",
+        "Tek dokunuşla başla: doğru parçayı seç; domino, bomba ve roketlerden oluşan zincirleme tepkimeyle tüm tahtayı temizle. İleride zamanlama da önem kazanır.",
+        "Mulai dengan satu sentuhan: pilih keping yang tepat dan picu reaksi berantai domino, bom, dan roket yang membersihkan seluruh papan. Di level lanjut, waktu sentuhan juga menentukan.",
+        "Bắt đầu chỉ với một chạm: chọn đúng quân và kích hoạt phản ứng dây chuyền gồm domino, bom và tên lửa để dọn sạch cả bàn. Về sau, thời điểm chạm cũng rất quan trọng.",
+        "शुरुआत बस एक टैप से: सही टुकड़ा चुनें और डोमिनो, बम और रॉकेट की चेन रिएक्शन से पूरा बोर्ड साफ़ करें। आगे चलकर टैप का समय भी मायने रखता है।",
+        "ابدأ بلمسة واحدة: اختر القطعة الصحيحة وأطلق تفاعلًا متسلسلًا من الدومينو والقنابل والصواريخ ينظّف اللوحة كلها. ولاحقًا يصبح التوقيت مهمًا أيضًا.",
+        "はじめはワンタップ。正しいピースを選び、ドミノ・爆弾・ロケットの連鎖で盤面をすべて消そう。先のステージでは、タップするタイミングも大切です。",
+        "처음엔 단 한 번의 터치. 알맞은 조각을 골라 도미노, 폭탄, 로켓의 연쇄 반응으로 판을 모두 비우세요. 나중에는 터치하는 타이밍도 중요해집니다.",
+        "从一次点击开始：选对一块，引发多米诺、炸弹和火箭的连锁反应，清空整个棋盘。往后，点击的时机也很关键。"],
+    "sunhalt_text": [
+        "The sun stopped in the sky, and now it trembles. Lead one of three peoples in short strategy matches where the line between day and night moves across the map and changes who has the edge.",
+        "O sol parou no céu e agora começou a tremer. Comande um de três povos em partidas curtas de estratégia, em que a linha entre o dia e a noite anda pelo mapa e muda quem está em vantagem.",
+        "El sol se detuvo en el cielo y ahora tiembla. Dirige a uno de tres pueblos en partidas cortas de estrategia, donde la línea entre el día y la noche recorre el mapa y cambia quién tiene la ventaja.",
+        "Le soleil s'est arrêté dans le ciel, et voilà qu'il tremble. Menez l'un des trois peuples dans de courtes parties de stratégie où la frontière entre le jour et la nuit traverse la carte et fait changer l'avantage de camp.",
+        "Die Sonne blieb am Himmel stehen, und nun bebt sie. Führe eines von drei Völkern in kurzen Strategiepartien, in denen die Grenze zwischen Tag und Nacht über die Karte wandert und den Vorteil verschiebt.",
+        "Солнце застыло в небе, а теперь задрожало. Ведите один из трёх народов в коротких стратегических партиях, где граница дня и ночи движется по карте и меняет расклад сил.",
+        "Güneş gökyüzünde durdu, şimdi ise titriyor. Üç halktan birini yönet; kısa strateji maçlarında gündüzle gece arasındaki çizgi haritada ilerler ve üstünlüğü değiştirir.",
+        "Matahari berhenti di langit, dan kini ia bergetar. Pimpin salah satu dari tiga bangsa dalam pertandingan strategi singkat, saat garis antara siang dan malam bergerak di peta dan mengubah siapa yang unggul.",
+        "Mặt trời đã dừng lại trên bầu trời, và giờ nó đang rung chuyển. Hãy dẫn dắt một trong ba tộc người qua những trận chiến thuật ngắn, nơi ranh giới ngày và đêm di chuyển trên bản đồ và làm thay đổi lợi thế.",
+        "सूरज आसमान में रुक गया था, और अब वह काँप रहा है। छोटे रणनीति मुक़ाबलों में तीन में से एक क़बीले की अगुवाई करें, जहाँ दिन और रात की रेखा नक्शे पर चलती है और बढ़त बदल देती है।",
+        "توقفت الشمس في السماء، وها هي الآن ترتجف. قُد شعبًا من ثلاثة شعوب في مباريات استراتيجية قصيرة، يتحرك فيها الخط الفاصل بين النهار والليل عبر الخريطة فيغيّر صاحب الأفضلية.",
+        "空で止まった太陽が、いま震えはじめた。3つの民からひとつを率いる短時間の戦略バトル。昼と夜の境目がマップを動き、有利な側が入れ替わります。",
+        "하늘에 멈춰 선 태양이 이제 흔들리기 시작했습니다. 세 종족 중 하나를 이끌고 짧은 전략 전투를 벌이세요. 낮과 밤의 경계가 지도를 가로지르며 유리한 쪽을 바꿉니다.",
+        "太阳停在空中，如今开始颤动。在短局策略对战中率领三个民族之一；昼夜的分界线在地图上移动，优势也随之易手。"],
+    "about_jellumble": ["a puzzle where the whole box tips over and the jellies merge.", "um quebra-cabeça em que a caixa inteira tomba e as gelatinas se juntam.", "un rompecabezas donde toda la caja se inclina y las gelatinas se unen.", "un puzzle où toute la boîte bascule et où les gelées fusionnent.", "ein Puzzle, bei dem die ganze Kiste kippt und die Gelees verschmelzen.", "головоломка, где опрокидывается вся коробка, а желейки сливаются.", "bütün kutunun devrildiği ve jölelerin birleştiği bir bulmaca.", "teka-teki di mana seluruh kotak miring dan jeli-jeli menyatu.", "trò giải đố nơi cả chiếc hộp nghiêng đổ và các viên thạch nhập lại.", "एक पहेली जिसमें पूरा डिब्बा लुढ़कता है और जेली आपस में मिल जाती हैं।", "لعبة ألغاز ينقلب فيها الصندوق كله وتندمج قطع الهلام.", "箱ごと傾けてゼリーを合体させるパズル。", "상자를 통째로 기울여 젤리를 합치는 퍼즐.", "整个盒子倾倒、果冻相互合成的益智游戏。"],
+    "about_domiboom": ["a puzzle where the right tap sets off a chain reaction.", "um quebra-cabeça em que o toque certo solta uma reação em cadeia.", "un rompecabezas donde el toque justo desata una reacción en cadena.", "un puzzle où la bonne touche déclenche une réaction en chaîne.", "ein Puzzle, bei dem der richtige Tipp eine Kettenreaktion auslöst.", "головоломка, где верное касание запускает цепную реакцию.", "doğru dokunuşun zincirleme tepkime başlattığı bir bulmaca.", "teka-teki di mana sentuhan yang tepat memicu reaksi berantai.", "trò giải đố nơi một chạm đúng tạo nên phản ứng dây chuyền.", "एक पहेली जिसमें सही टैप चेन रिएक्शन शुरू कर देता है।", "لعبة ألغاز تطلق فيها اللمسة الصحيحة تفاعلًا متسلسلًا.", "正しいタップが連鎖を起こすパズル。", "알맞은 터치 한 번이 연쇄 반응을 일으키는 퍼즐.", "点对一下就能引发连锁反应的益智游戏。"],
+    "about_sunhalt": ["pocket strategy where day and night move across the map.", "estratégia de bolso em que o dia e a noite andam pelo mapa.", "estrategia de bolsillo donde el día y la noche recorren el mapa.", "de la stratégie de poche où le jour et la nuit traversent la carte.", "Strategie für unterwegs, bei der Tag und Nacht über die Karte wandern.", "карманная стратегия, где день и ночь движутся по карте.", "gündüzle gecenin haritada ilerlediği cep boyu bir strateji.", "strategi saku di mana siang dan malam bergerak di peta.", "game chiến thuật bỏ túi nơi ngày và đêm di chuyển trên bản đồ.", "जेब में समाने वाला रणनीति गेम, जिसमें दिन और रात नक्शे पर चलते हैं।", "لعبة استراتيجية للجيب يتحرك فيها النهار والليل عبر الخريطة.", "昼と夜がマップを動く、ポケットサイズの戦略ゲーム。", "낮과 밤이 지도를 가로지르는 주머니 속 전략 게임.", "昼夜在地图上移动的口袋策略游戏。"],
+    "chip_puzzle": ["Puzzle", "Quebra-cabeça", "Rompecabezas", "Puzzle", "Puzzle", "Головоломка", "Bulmaca", "Teka-teki", "Giải đố", "पहेली", "ألغاز", "パズル", "퍼즐", "益智"],
+    "chip_strategy": ["Strategy", "Estratégia", "Estrategia", "Stratégie", "Strategie", "Стратегия", "Strateji", "Strategi", "Chiến thuật", "रणनीति", "استراتيجية", "戦略", "전략", "策略"],
 }
 
 # Selo igual ao de outro jogo (mesmo texto nas 14 línguas)
 COPIAR = {"bonkatraz_tag": "sordim_tag"}
+
+# Selo de jogo de celular em desenvolvimento: o do Sordim com a plataforma trocada
+SELO_CELULAR = ["jellumble_tag", "domiboom_tag", "sunhalt_tag"]
 
 REMOVER =["about_p2", "chip_arena5"]  # texto dos nomes em hebraico: saiu do site em 27/11
 
@@ -331,6 +385,8 @@ for i, code in enumerate(LANGS):
         d[k] = vals[i]
     for k, origem in COPIAR.items():
         d[k] = d[origem]
+    for k in SELO_CELULAR:
+        d[k] = d["sordim_tag"].split(" · ")[0] + " · Android · iPhone"
     for k in REMOVER:
         d.pop(k, None)
     io.open(p, "w", encoding="utf-8", newline="\n").write(json.dumps(d, ensure_ascii=False, indent=1))

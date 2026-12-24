@@ -118,5 +118,16 @@
  "remove_ok": "Permintaan diterima. Kami akan menghapusnya dari situs ini dalam 7 hari.",
  "rules_age": "Jika usiamu di bawah 18 tahun, kamu menyatakan bahwa orang tua atau wali sah menyetujui aturan ini.",
  "rules_link": "Baca aturan",
- "privacy_site": "Situs web"
+ "privacy_site": "Situs web",
+ "jellumble_text": "Geser jarimu dan seluruh kotak pun miring: jeli-jeli meluncur, dan yang sama akan menyatu menjadi lebih besar saat bersentuhan. Rencanakan kemiringannya dan ciptakan reaksi berantai.",
+ "domiboom_text": "Mulai dengan satu sentuhan: pilih keping yang tepat dan picu reaksi berantai domino, bom, dan roket yang membersihkan seluruh papan. Di level lanjut, waktu sentuhan juga menentukan.",
+ "sunhalt_text": "Matahari berhenti di langit, dan kini ia bergetar. Pimpin salah satu dari tiga bangsa dalam pertandingan strategi singkat, saat garis antara siang dan malam bergerak di peta dan mengubah siapa yang unggul.",
+ "about_jellumble": "teka-teki di mana seluruh kotak miring dan jeli-jeli menyatu.",
+ "about_domiboom": "teka-teki di mana sentuhan yang tepat memicu reaksi berantai.",
+ "about_sunhalt": "strategi saku di mana siang dan malam bergerak di peta.",
+ "chip_puzzle": "Teka-teki",
+ "chip_strategy": "Strategi",
+ "jellumble_tag": "Dalam pengembangan · Android · iPhone",
+ "domiboom_tag": "Dalam pengembangan · Android · iPhone",
+ "sunhalt_tag": "Dalam pengembangan · Android · iPhone"
 }
