@@ -41,7 +41,7 @@
  "about_h_how": "हम कैसे काम करते हैं",
  "about_p_how": "हम एक छोटा स्टूडियो हैं और खिलाड़ियों के क़रीब रहते हैं। हम हर वर्ज़न को रिलीज़ से पहले टेस्ट करते हैं, खिलाड़ियों के सुझाव पढ़ते हैं और अपने गेम अक्सर अपडेट करते हैं। हम चाहते हैं कि हर गेम खिलाड़ी की भाषा बोले: Milim पहले से पुर्तगाली, अंग्रेज़ी और स्पेनिश में है, और यह वेबसाइट 14 भाषाओं में है।",
  "about_h_partners": "साझेदार",
- "about_p_partners": "हम Fazay Games का भी साथ देते हैं, जो हमारा साझेदार स्टूडियो है और OVERSPRAY तथा Poo Tycoon: Total Chaos बनाता है।",
+ "about_p_partners": "हम Fazay Games का भी साथ देते हैं, जो हमारा साझेदार स्टूडियो है और OVERSPRAY, Truco de Boteco तथा Poo Tycoon: Total Chaos बनाता है।",
  "wishlist": "विशलिस्ट में जोड़ें",
  "aria_close": "बंद करें",
  "aria_prev": "पिछला वीडियो",
@@ -129,5 +129,8 @@
  "chip_strategy": "रणनीति",
  "jellumble_tag": "विकास में · Android · iPhone",
  "domiboom_tag": "विकास में · Android · iPhone",
- "sunhalt_tag": "विकास में · Android · iPhone"
+ "sunhalt_tag": "विकास में · Android · iPhone",
+ "truco_text": "ब्राज़ील के बारों का ताश का खेल: साथी को गुप्त इशारे, ब्लफ़ और दोस्तों के साथ ऑनलाइन टेबल। Truco Paulista और Argentino, पुर्तगाली और स्पेनिश में।",
+ "chip_cards": "ताश का खेल",
+ "truco_tag": "अभी उपलब्ध · Android · iPhone · 18+"
 }

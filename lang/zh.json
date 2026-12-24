@@ -41,7 +41,7 @@
  "about_h_how": "我们的工作方式",
  "about_p_how": "我们是一家贴近玩家的小型工作室。每个版本在发布前都会经过测试，我们会阅读玩家的建议，并经常更新游戏。我们希望每款游戏都能说玩家的语言：Milim 已支持葡萄牙语、英语和西班牙语，本网站提供 14 种语言。",
  "about_h_partners": "合作伙伴",
- "about_p_partners": "我们也支持合作工作室 Fazay Games，他们是 OVERSPRAY 和 Poo Tycoon: Total Chaos 的开发者。",
+ "about_p_partners": "我们也支持合作工作室 Fazay Games，他们是 OVERSPRAY、Truco de Boteco 和 Poo Tycoon: Total Chaos 的开发者。",
  "wishlist": "添加至愿望单",
  "aria_close": "关闭",
  "aria_prev": "上一个视频",
@@ -129,5 +129,8 @@
  "chip_strategy": "策略",
  "jellumble_tag": "开发中 · Android · iPhone",
  "domiboom_tag": "开发中 · Android · iPhone",
- "sunhalt_tag": "开发中 · Android · iPhone"
+ "sunhalt_tag": "开发中 · Android · iPhone",
+ "truco_text": "巴西酒吧纸牌游戏：给搭档打暗号、虚张声势，还能和朋友在线同桌。支持保利斯塔和阿根廷特鲁科规则，提供葡萄牙语和西班牙语。",
+ "chip_cards": "纸牌游戏",
+ "truco_tag": "现已上线 · Android · iPhone · 18+"
 }

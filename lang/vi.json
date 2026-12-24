@@ -41,7 +41,7 @@
  "about_h_how": "Cách chúng tôi làm việc",
  "about_p_how": "Chúng tôi là một studio nhỏ, gần gũi với người chơi. Chúng tôi thử nghiệm mỗi phiên bản trước khi phát hành, đọc góp ý của người chơi và cập nhật game thường xuyên. Chúng tôi muốn mỗi trò chơi nói ngôn ngữ của người chơi: Milim đã có tiếng Bồ Đào Nha, tiếng Anh và tiếng Tây Ban Nha, còn trang web này có 14 ngôn ngữ.",
  "about_h_partners": "Đối tác",
- "about_p_partners": "Chúng tôi cũng hỗ trợ Fazay Games, studio đối tác, đội ngũ tạo ra OVERSPRAY và Poo Tycoon: Total Chaos.",
+ "about_p_partners": "Chúng tôi cũng hỗ trợ Fazay Games, studio đối tác, đội ngũ tạo ra OVERSPRAY, Truco de Boteco và Poo Tycoon: Total Chaos.",
  "wishlist": "Thêm vào danh sách mong muốn",
  "aria_close": "Đóng",
  "aria_prev": "Video trước",
@@ -129,5 +129,8 @@
  "chip_strategy": "Chiến thuật",
  "jellumble_tag": "Đang phát triển · Android · iPhone",
  "domiboom_tag": "Đang phát triển · Android · iPhone",
- "sunhalt_tag": "Đang phát triển · Android · iPhone"
+ "sunhalt_tag": "Đang phát triển · Android · iPhone",
+ "truco_text": "Game bài của quán bar Brazil: ra dấu bí mật cho đồng đội, hù dọa và bàn chơi online cùng bạn bè. Truco Paulista và Argentino, bằng tiếng Bồ Đào Nha và Tây Ban Nha.",
+ "chip_cards": "Game bài",
+ "truco_tag": "Đã có · Android · iPhone · 18+"
 }

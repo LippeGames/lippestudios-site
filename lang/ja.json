@@ -41,7 +41,7 @@
  "about_h_how": "私たちの進め方",
  "about_p_how": "私たちはプレイヤーとの距離が近い小さなスタジオです。リリース前にすべてのバージョンをテストし、プレイヤーの提案を読み、こまめにアップデートしています。どのゲームもプレイヤーの言葉で遊べるようにしたいと考えています。Milimはすでにポルトガル語・英語・スペイン語に対応し、このサイトは14言語に対応しています。",
  "about_h_partners": "パートナー",
- "about_p_partners": "パートナースタジオのFazay Gamesも応援しています。OVERSPRAYとPoo Tycoon: Total Chaosの開発元です。",
+ "about_p_partners": "パートナースタジオのFazay Gamesも応援しています。OVERSPRAY、Truco de Boteco、Poo Tycoon: Total Chaosの開発元です。",
  "wishlist": "ウィッシュリストに追加",
  "aria_close": "閉じる",
  "aria_prev": "前の動画",
@@ -129,5 +129,8 @@
  "chip_strategy": "戦略",
  "jellumble_tag": "開発中 · Android · iPhone",
  "domiboom_tag": "開発中 · Android · iPhone",
- "sunhalt_tag": "開発中 · Android · iPhone"
+ "sunhalt_tag": "開発中 · Android · iPhone",
+ "truco_text": "ブラジルの酒場のカードゲーム。相棒への秘密の合図、ブラフ、友だちとのオンライン卓。トゥルコ・パウリスタとアルゼンチンルール、ポルトガル語とスペイン語に対応。",
+ "chip_cards": "カードゲーム",
+ "truco_tag": "配信中 · Android · iPhone · 18+"
 }

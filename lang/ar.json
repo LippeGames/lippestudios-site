@@ -41,7 +41,7 @@
  "about_h_how": "كيف نعمل",
  "about_p_how": "نحن استوديو صغير وقريب من اللاعبين. نختبر كل إصدار قبل إطلاقه، ونقرأ اقتراحات اللاعبين، ونحدّث ألعابنا باستمرار. نريد أن تتحدث كل لعبة بلغة لاعبيها: Milim متاحة بالفعل بالبرتغالية والإنجليزية والإسبانية، وهذا الموقع متاح بـ 14 لغة.",
  "about_h_partners": "الشركاء",
- "about_p_partners": "ندعم أيضًا Fazay Games، الاستوديو الشريك وصانع OVERSPRAY وPoo Tycoon: Total Chaos.",
+ "about_p_partners": "ندعم أيضًا Fazay Games، الاستوديو الشريك وصانع OVERSPRAY وTruco de Boteco وPoo Tycoon: Total Chaos.",
  "wishlist": "أضف إلى قائمة الأمنيات",
  "aria_close": "إغلاق",
  "aria_prev": "الفيديو السابق",
@@ -129,5 +129,8 @@
  "chip_strategy": "استراتيجية",
  "jellumble_tag": "قيد التطوير · Android · iPhone",
  "domiboom_tag": "قيد التطوير · Android · iPhone",
- "sunhalt_tag": "قيد التطوير · Android · iPhone"
+ "sunhalt_tag": "قيد التطوير · Android · iPhone",
+ "truco_text": "لعبة ورق من حانات البرازيل: إشارات سرية لشريكك وخداع وطاولات عبر الإنترنت مع الأصدقاء. تروكو باوليستا والأرجنتيني، بالبرتغالية والإسبانية.",
+ "chip_cards": "لعبة ورق",
+ "truco_tag": "متاحة الآن · Android · iPhone · 18+"
 }

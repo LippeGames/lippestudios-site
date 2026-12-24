@@ -41,7 +41,7 @@
  "about_h_how": "Nasıl çalışıyoruz",
  "about_p_how": "Oyuncularına yakın, küçük bir stüdyoyuz. Her sürümü yayınlamadan önce test ediyor, oyuncuların önerilerini okuyor ve oyunlarımızı sık sık güncelliyoruz. Her oyunun oyuncunun dilini konuşmasını istiyoruz: Milim şimdiden Portekizce, İngilizce ve İspanyolca; bu site ise 14 dilde.",
  "about_h_partners": "Ortaklar",
- "about_p_partners": "Ayrıca OVERSPRAY ve Poo Tycoon: Total Chaos'un yapımcısı olan ortak stüdyomuz Fazay Games'i de destekliyoruz.",
+ "about_p_partners": "Ayrıca OVERSPRAY, Truco de Boteco ve Poo Tycoon: Total Chaos'un yapımcısı olan ortak stüdyomuz Fazay Games'i de destekliyoruz.",
  "wishlist": "İstek listesine ekle",
  "aria_close": "Kapat",
  "aria_prev": "Önceki video",
@@ -129,5 +129,8 @@
  "chip_strategy": "Strateji",
  "jellumble_tag": "Geliştiriliyor · Android · iPhone",
  "domiboom_tag": "Geliştiriliyor · Android · iPhone",
- "sunhalt_tag": "Geliştiriliyor · Android · iPhone"
+ "sunhalt_tag": "Geliştiriliyor · Android · iPhone",
+ "truco_text": "Brezilya barlarının kart oyunu: ortağına gizli işaretler, blöf ve arkadaşlarla çevrimiçi masalar. Truco Paulista ve Argentino; Portekizce ve İspanyolca.",
+ "chip_cards": "Kart oyunu",
+ "truco_tag": "Şimdi mevcut · Android · iPhone · 18+"
 }

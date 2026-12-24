@@ -41,7 +41,7 @@
  "about_h_how": "우리가 일하는 방식",
  "about_p_how": "우리는 플레이어와 가까운 작은 스튜디오입니다. 출시 전에 모든 버전을 테스트하고, 플레이어의 제안을 읽고, 게임을 자주 업데이트합니다. 모든 게임이 플레이어의 언어로 말하길 바랍니다. Milim은 이미 포르투갈어, 영어, 스페인어를 지원하며 이 웹사이트는 14개 언어로 제공됩니다.",
  "about_h_partners": "파트너",
- "about_p_partners": "OVERSPRAY와 Poo Tycoon: Total Chaos를 만든 파트너 스튜디오 Fazay Games도 함께 응원합니다.",
+ "about_p_partners": "OVERSPRAY, Truco de Boteco, Poo Tycoon: Total Chaos를 만든 파트너 스튜디오 Fazay Games도 함께 응원합니다.",
  "wishlist": "찜 목록에 추가",
  "aria_close": "닫기",
  "aria_prev": "이전 동영상",
@@ -129,5 +129,8 @@
  "chip_strategy": "전략",
  "jellumble_tag": "개발 중 · Android · iPhone",
  "domiboom_tag": "개발 중 · Android · iPhone",
- "sunhalt_tag": "개발 중 · Android · iPhone"
+ "sunhalt_tag": "개발 중 · Android · iPhone",
+ "truco_text": "브라질 술집의 카드 게임: 파트너에게 보내는 비밀 신호, 블러핑, 친구와 함께하는 온라인 테이블. 트루코 파울리스타와 아르헨티노, 포르투갈어와 스페인어 지원.",
+ "chip_cards": "카드 게임",
+ "truco_tag": "지금 이용 가능 · Android · iPhone · 18+"
 }

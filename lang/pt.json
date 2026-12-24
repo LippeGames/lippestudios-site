@@ -41,7 +41,7 @@
  "about_h_how": "Como trabalhamos",
  "about_p_how": "Somos um estúdio pequeno e perto de quem joga. Testamos cada versão antes de lançar, lemos as sugestões dos jogadores e atualizamos os jogos com frequência. Fazemos questão de que cada jogo fale a língua de quem joga: o Milim já tem português, inglês e espanhol, e este site está em 14 idiomas.",
  "about_h_partners": "Parceiros",
- "about_p_partners": "Também apoiamos a Fazay Games, estúdio parceiro, responsável pelo OVERSPRAY e pelo Poo Tycoon: Total Chaos.",
+ "about_p_partners": "Também apoiamos a Fazay Games, estúdio parceiro, responsável pelo OVERSPRAY, pelo Truco de Boteco e pelo Poo Tycoon: Total Chaos.",
  "wishlist": "Lista de desejos",
  "aria_close": "Fechar",
  "aria_prev": "Vídeo anterior",
@@ -129,5 +129,8 @@
  "chip_strategy": "Estratégia",
  "jellumble_tag": "Em desenvolvimento · Android · iPhone",
  "domiboom_tag": "Em desenvolvimento · Android · iPhone",
- "sunhalt_tag": "Em desenvolvimento · Android · iPhone"
+ "sunhalt_tag": "Em desenvolvimento · Android · iPhone",
+ "truco_text": "O truco do bar da esquina: sinal escondido para o parceiro, blefe e mesas online com os amigos. Truco Paulista e Argentino, em português e espanhol.",
+ "chip_cards": "Jogo de cartas",
+ "truco_tag": "Disponível · Android · iPhone · 18+"
 }

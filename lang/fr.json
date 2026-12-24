@@ -41,7 +41,7 @@
  "about_h_how": "Notre façon de travailler",
  "about_p_how": "Nous sommes un petit studio, proche de celles et ceux qui jouent. Nous testons chaque version avant sa sortie, lisons les suggestions des joueurs et mettons nos jeux à jour souvent. Nous voulons que chaque jeu parle la langue de ses joueurs : Milim existe déjà en portugais, en anglais et en espagnol, et ce site est disponible en 14 langues.",
  "about_h_partners": "Partenaires",
- "about_p_partners": "Nous soutenons aussi Fazay Games, notre studio partenaire, à l'origine d'OVERSPRAY et de Poo Tycoon: Total Chaos.",
+ "about_p_partners": "Nous soutenons aussi Fazay Games, notre studio partenaire, à l'origine d'OVERSPRAY, de Truco de Boteco et de Poo Tycoon: Total Chaos.",
  "wishlist": "Ajouter à la liste de souhaits",
  "aria_close": "Fermer",
  "aria_prev": "Vidéo précédente",
@@ -129,5 +129,8 @@
  "chip_strategy": "Stratégie",
  "jellumble_tag": "En développement · Android · iPhone",
  "domiboom_tag": "En développement · Android · iPhone",
- "sunhalt_tag": "En développement · Android · iPhone"
+ "sunhalt_tag": "En développement · Android · iPhone",
+ "truco_text": "Le jeu de cartes des bars brésiliens : signes secrets à votre partenaire, bluff et tables en ligne entre amis. Truco Paulista et Argentino, en portugais et en espagnol.",
+ "chip_cards": "Jeu de cartes",
+ "truco_tag": "Disponible · Android · iPhone · 18+"
 }
