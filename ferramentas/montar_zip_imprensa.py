@@ -4,7 +4,7 @@
 import os, zipfile
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-JOGOS = ["milim", "sarrafo", "sordim", "crav", "bonkatraz"]
+JOGOS = ["milim", "sarrafo", "sordim", "crav", "bonkatraz", "jellumble", "domiboom", "sunhalt"]
 saida = os.path.join(ROOT, "press", "lippe_studios_press_kit.zip")
 
 with zipfile.ZipFile(saida, "w", zipfile.ZIP_STORED) as z:  # JPG/PNG já são comprimidos
