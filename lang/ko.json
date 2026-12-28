@@ -136,5 +136,15 @@
  "demo_cta": "무료 데모 플레이",
  "gulpaburp_text": "당신은 살아 있는 도시락 가방! 음식 세 개를 삼켜 배 속에서 섞고, 트림으로 냉장고를 뒤덮은 곰팡이를 날려 버리세요. 조합마다 트림이 다르고, 모두 56가지를 찾을 수 있습니다.",
  "about_gulpaburp": "살아 있는 도시락 가방이 트림으로 냉장고 곰팡이를 없애는 퍼즐.",
- "gulpaburp_tag": "지금 이용 가능 · Android"
+ "gulpaburp_tag": "지금 이용 가능 · Android",
+ "wobbletray_text": "흔들리는 접시 탑을 든 덜렁대는 웨이터가 되어 보세요. 높이 쌓을수록 더 많이 벌어요. 물웅덩이를 피해, 무너지기 전에 요리를 알맞은 테이블로 나르세요.",
+ "about_wobbletray": "덜렁대는 웨이터와 흔들리는 접시 탑의 균형 잡기 게임.",
+ "bouncapult_text": "도시에서 가장 핫한 파티의 문을 지키세요. 규칙을 읽고, 손님을 콕 찔러 변장을 밝혀낸 뒤, 들여보낼지 투석기로 날려 버릴지 정하세요.",
+ "about_bouncapult": "사칭 손님을 투석기로 날려 버리는 파티 문지기 게임.",
+ "tombatolo_text": "흐물흐물한 꼬마 주인공과 함께 물 위의 엉뚱한 장애물 코스를 달리고, 뛰고, 몸을 날리세요. 거대한 망치와 비누 바닥, 수수께끼 문이 넘어뜨리려고 기다립니다.",
+ "about_tombatolo": "넘어지는 것도 재미의 절반인 장애물 코스.",
+ "chip_arcade": "아케이드",
+ "wobbletray_tag": "개발 중 · Android · iPhone",
+ "bouncapult_tag": "개발 중 · Android · iPhone",
+ "tombatolo_tag": "개발 중 · Android · iPhone"
 }

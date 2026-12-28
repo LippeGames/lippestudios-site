@@ -136,5 +136,15 @@
  "demo_cta": "Jouer à la démo gratuite",
  "gulpaburp_text": "Vous êtes une boîte à goûter vivante : avalez trois aliments, mélangez-les dans votre ventre et rotez pour chasser la moisissure du frigo. Chaque mélange donne un rot différent, et il y en a 56 à découvrir.",
  "about_gulpaburp": "un puzzle où une boîte à goûter vivante rote pour chasser la moisissure du frigo.",
- "gulpaburp_tag": "Disponible · Android"
+ "gulpaburp_tag": "Disponible · Android",
+ "wobbletray_text": "Vous êtes un serveur maladroit avec une tour d'assiettes bancale. Empilez plus haut pour gagner plus, évitez les flaques et apportez chaque plat à la bonne table avant que tout s'écroule.",
+ "about_wobbletray": "un jeu d'équilibre avec un serveur maladroit et une tour d'assiettes bancale.",
+ "bouncapult_text": "Vous gardez la porte de la fête la plus courue de la ville. Lisez la règle, titillez les invités pour démasquer les déguisements et choisissez : les laisser entrer ou les catapulter.",
+ "about_bouncapult": "un videur de fête qui catapulte les imposteurs.",
+ "tombatolo_text": "Courez, sautez et plongez dans un parcours d'obstacles loufoque au-dessus de l'eau avec un petit héros tout mou. Marteaux géants, sols savonneux et portes mystère n'attendent que de vous faire tomber.",
+ "about_tombatolo": "un parcours d'obstacles où tomber fait la moitié du plaisir.",
+ "chip_arcade": "Arcade",
+ "wobbletray_tag": "En développement · Android · iPhone",
+ "bouncapult_tag": "En développement · Android · iPhone",
+ "tombatolo_tag": "En développement · Android · iPhone"
 }

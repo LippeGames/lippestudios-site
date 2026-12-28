@@ -136,5 +136,15 @@
  "demo_cta": "畅玩免费试玩版",
  "gulpaburp_text": "你是一个活的午餐盒：吞下三种食物，在肚子里混合，再打个嗝，消灭占领冰箱的霉菌。每种搭配都会打出不同的嗝，共有56种等你发现。",
  "about_gulpaburp": "一款益智游戏：活的午餐盒靠打嗝清除冰箱里的霉菌。",
- "gulpaburp_tag": "现已上线 · Android"
+ "gulpaburp_tag": "现已上线 · Android",
+ "wobbletray_text": "你是一名笨手笨脚的服务员，托着摇摇晃晃的盘子塔。叠得越高赚得越多，避开水洼，在全部倒塌之前把每道菜送到正确的餐桌。",
+ "about_wobbletray": "一款平衡游戏：笨拙的服务员托着摇晃的盘子塔。",
+ "bouncapult_text": "你负责把守全城最火派对的大门。看清规则，戳一戳客人识破伪装，然后决定：放行，还是用弹射器送走。",
+ "about_bouncapult": "派对门卫用弹射器送走冒牌客人。",
+ "tombatolo_text": "操控软趴趴的小主角，在水上搞笑障碍赛道中奔跑、跳跃、飞扑。巨型锤子、肥皂地板和神秘之门都等着把你撞倒。",
+ "about_tombatolo": "摔倒也是一半乐趣的障碍赛。",
+ "chip_arcade": "街机",
+ "wobbletray_tag": "开发中 · Android · iPhone",
+ "bouncapult_tag": "开发中 · Android · iPhone",
+ "tombatolo_tag": "开发中 · Android · iPhone"
 }

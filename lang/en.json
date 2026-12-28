@@ -136,5 +136,15 @@
  "demo_cta": "Play the free demo",
  "gulpaburp_text": "You are a living lunchbox: gulp down three foods, mix them in your belly and burp away the mold taking over the fridge. Every mix makes a different burp, and there are 56 to discover.",
  "about_gulpaburp": "a puzzle where a living lunchbox burps the mold out of the fridge.",
- "gulpaburp_tag": "Available now · Android"
+ "gulpaburp_tag": "Available now · Android",
+ "wobbletray_text": "You are a clumsy waiter with a wobbly tower of plates. Stack them higher to earn more, dodge the puddles and get each dish to the right table before it all comes down.",
+ "about_wobbletray": "a balancing game about a clumsy waiter and a wobbly tower of plates.",
+ "bouncapult_text": "You guard the door of the hottest party in town. Read the rule, poke the guests to expose the disguises and choose: let them in or launch them with the catapult.",
+ "about_bouncapult": "a party bouncer who launches impostors with a catapult.",
+ "tombatolo_text": "Run, jump and dive through a silly obstacle course over the water with a floppy little hero. Giant hammers, soapy floors and mystery doors are all waiting to knock you down.",
+ "about_tombatolo": "an obstacle course where falling down is half the fun.",
+ "chip_arcade": "Arcade",
+ "wobbletray_tag": "In development · Android · iPhone",
+ "bouncapult_tag": "In development · Android · iPhone",
+ "tombatolo_tag": "In development · Android · iPhone"
 }

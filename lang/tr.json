@@ -136,5 +136,15 @@
  "demo_cta": "Ücretsiz demoyu oyna",
  "gulpaburp_text": "Sen canlı bir beslenme çantasısın: üç yiyecek yut, karnında karıştır ve geğirerek buzdolabını saran küfü yok et. Her karışım farklı bir geğirti çıkarır; keşfedilecek 56 tane var.",
  "about_gulpaburp": "canlı bir beslenme çantasının geğirerek buzdolabındaki küfü temizlediği bir bulmaca.",
- "gulpaburp_tag": "Şimdi mevcut · Android"
+ "gulpaburp_tag": "Şimdi mevcut · Android",
+ "wobbletray_text": "Sallanan bir tabak kulesi taşıyan sakar bir garsonsun. Daha çok kazanmak için daha yükseğe diz, su birikintilerinden kaç ve her şey devrilmeden her tabağı doğru masaya götür.",
+ "about_wobbletray": "sakar bir garson ve sallanan tabak kulesiyle bir denge oyunu.",
+ "bouncapult_text": "Şehrin en gözde partisinin kapısındasın. Kuralı oku, kılık değiştirenleri ortaya çıkarmak için konukları dürt ve seç: içeri al ya da mancınıkla fırlat.",
+ "about_bouncapult": "sahtekârları mancınıkla fırlatan bir parti görevlisi.",
+ "tombatolo_text": "Pelte gibi küçük bir kahramanla suyun üstündeki çılgın engel parkurunda koş, zıpla ve dal. Dev çekiçler, sabunlu zeminler ve gizemli kapılar seni devirmek için bekliyor.",
+ "about_tombatolo": "düşmenin eğlencenin yarısı olduğu bir engel parkuru.",
+ "chip_arcade": "Arcade",
+ "wobbletray_tag": "Geliştiriliyor · Android · iPhone",
+ "bouncapult_tag": "Geliştiriliyor · Android · iPhone",
+ "tombatolo_tag": "Geliştiriliyor · Android · iPhone"
 }
