@@ -19,8 +19,8 @@
  "sordim_text": "Um RPG de sobrevivência num mundo grande de ilhas flutuantes. Junte os amigos, evolua suas habilidades e enfrente as criaturas de cada região.",
  "crav_tag": "Disponível · Android · iPhone",
  "crav_text": "Um jogo de ação e sobrevivência para o celular. Desvie com o dedo, aguente onda após onda e enfrente o chefe no fim de cada mapa.",
- "overspray_tag": "Acesso Antecipado · Grátis · PC (Steam)",
- "overspray_text": "Um jogo de paintball tático 4v4 em primeira pessoa. Já em Acesso Antecipado, grátis na Steam.",
+ "overspray_tag": "Acesso Antecipado · Grátis · PC (Steam, Epic Games)",
+ "overspray_text": "Um jogo de paintball tático 4v4 em primeira pessoa. Já em Acesso Antecipado, grátis na Steam e na Epic Games.",
  "overspray_cta": "Jogar grátis na Steam",
  "poo_tag": "Em desenvolvimento · PC (Steam)",
  "poo_text": "Um tycoon de fazenda caótica: cuide dos bichos, recolha o cocô e monte esteiras e máquinas. Em breve na Steam.",
@@ -146,5 +146,6 @@
  "chip_arcade": "Arcade",
  "wobbletray_tag": "Em desenvolvimento · Android · iPhone",
  "bouncapult_tag": "Em desenvolvimento · Android · iPhone",
- "tombatolo_tag": "Em desenvolvimento · Android · iPhone"
+ "tombatolo_tag": "Em desenvolvimento · Android · iPhone",
+ "overspray_cta_epic": "Jogar grátis na Epic Games"
 }

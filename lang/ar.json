@@ -19,8 +19,8 @@
  "sordim_text": "لعبة تقمّص أدوار للبقاء في عالم واسع من الجزر العائمة. تعاون مع أصدقائك وطوّر مهاراتك وواجه مخلوقات كل منطقة.",
  "crav_tag": "متاحة الآن · Android · iPhone",
  "crav_text": "لعبة أكشن وبقاء لهاتفك. تفادَ بإصبعك وصمد موجة بعد موجة وواجه الزعيم في نهاية كل خريطة.",
- "overspray_tag": "وصول مبكر · مجاني · PC (Steam)",
- "overspray_text": "لعبة تصويب بكرات الطلاء تكتيكية 4 ضد 4 من منظور الشخص الأول. متاحة الآن بالوصول المبكر مجانًا على Steam.",
+ "overspray_tag": "وصول مبكر · مجاني · PC (Steam, Epic Games)",
+ "overspray_text": "لعبة تصويب بكرات الطلاء تكتيكية 4 ضد 4 من منظور الشخص الأول. متاحة الآن بالوصول المبكر مجانًا على Steam وEpic Games.",
  "overspray_cta": "العب مجانًا على Steam",
  "poo_tag": "قيد التطوير · PC (Steam)",
  "poo_text": "لعبة إدارة مزرعة فوضوية: اعتنِ بالحيوانات واجمع الروث وابنِ السيور والآلات. قريبًا على Steam.",
@@ -146,5 +146,6 @@
  "chip_arcade": "أركيد",
  "wobbletray_tag": "قيد التطوير · Android · iPhone",
  "bouncapult_tag": "قيد التطوير · Android · iPhone",
- "tombatolo_tag": "قيد التطوير · Android · iPhone"
+ "tombatolo_tag": "قيد التطوير · Android · iPhone",
+ "overspray_cta_epic": "العب مجانًا على Epic Games"
 }

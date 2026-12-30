@@ -19,8 +19,8 @@
  "sordim_text": "在漂浮岛屿组成的广阔世界里生存的 RPG。和好友组队,提升技能,迎战每个地区的生物。",
  "crav_tag": "现已上线 · Android · iPhone",
  "crav_text": "一款手机生存动作游戏。用手指闪避,一波接一波坚持下去,并在每张地图结尾挑战首领。",
- "overspray_tag": "抢先体验 · 免费 · PC (Steam)",
- "overspray_text": "一款第一人称 4v4 战术彩弹射击游戏。现已在 Steam 抢先体验，免费畅玩。",
+ "overspray_tag": "抢先体验 · 免费 · PC (Steam, Epic Games)",
+ "overspray_text": "一款第一人称 4v4 战术彩弹射击游戏。现已在 Steam 和 Epic Games 抢先体验，免费畅玩。",
  "overspray_cta": "在 Steam 免费游玩",
  "poo_tag": "开发中 · PC (Steam)",
  "poo_text": "混乱农场大亨:照顾动物、收集便便、建造传送带和机器。即将登陆 Steam。",
@@ -146,5 +146,6 @@
  "chip_arcade": "街机",
  "wobbletray_tag": "开发中 · Android · iPhone",
  "bouncapult_tag": "开发中 · Android · iPhone",
- "tombatolo_tag": "开发中 · Android · iPhone"
+ "tombatolo_tag": "开发中 · Android · iPhone",
+ "overspray_cta_epic": "在 Epic Games 免费游玩"
 }

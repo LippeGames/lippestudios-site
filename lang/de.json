@@ -19,8 +19,8 @@
  "sordim_text": "Ein Survival-Rollenspiel in einer großen Welt aus schwebenden Inseln. Tu dich mit Freunden zusammen, verbessere deine Fähigkeiten und stelle dich den Kreaturen jeder Region.",
  "crav_tag": "Jetzt verfügbar · Android · iPhone",
  "crav_text": "Ein Survival-Actionspiel für dein Handy. Weiche mit dem Finger aus, halte Welle um Welle durch und besiege am Ende jeder Karte den Boss.",
- "overspray_tag": "Early Access · Kostenlos · PC (Steam)",
- "overspray_text": "Ein taktischer 4-gegen-4-Paintball-Shooter aus der Ego-Perspektive. Jetzt im Early Access, kostenlos auf Steam.",
+ "overspray_tag": "Early Access · Kostenlos · PC (Steam, Epic Games)",
+ "overspray_text": "Ein taktischer 4-gegen-4-Paintball-Shooter aus der Ego-Perspektive. Jetzt im Early Access, kostenlos auf Steam und bei Epic Games.",
  "overspray_cta": "Kostenlos auf Steam spielen",
  "poo_tag": "In Entwicklung · PC (Steam)",
  "poo_text": "Ein chaotisches Bauernhof-Tycoon: Kümmere dich um die Tiere, sammle den Mist und baue Förderbänder und Maschinen. Bald auf Steam.",
@@ -146,5 +146,6 @@
  "chip_arcade": "Arcade",
  "wobbletray_tag": "In Entwicklung · Android · iPhone",
  "bouncapult_tag": "In Entwicklung · Android · iPhone",
- "tombatolo_tag": "In Entwicklung · Android · iPhone"
+ "tombatolo_tag": "In Entwicklung · Android · iPhone",
+ "overspray_cta_epic": "Kostenlos bei Epic Games spielen"
 }
