@@ -436,10 +436,10 @@ NOVOS = {
 }
 
 # Selo igual ao de outro jogo (mesmo texto nas 14 línguas)
-COPIAR = {"bonkatraz_tag": "sordim_tag", "truco_tag": "milim_tag"}
+COPIAR = {"bonkatraz_tag": "sordim_tag", "truco_tag": "milim_tag", "sunhalt_tag": "gulpaburp_tag"}
 
 # Selo de jogo de celular em desenvolvimento: o do Sordim com a plataforma trocada
-SELO_CELULAR = ["sunhalt_tag", "wobbletray_tag", "bouncapult_tag", "tombatolo_tag"]  # Jellumble, Domiboom e Gulpaburp ja publicados: nao por aqui
+SELO_CELULAR = ["wobbletray_tag", "bouncapult_tag", "tombatolo_tag"]  # Jellumble, Domiboom, Gulpaburp e Sunhalt ja publicados: nao por aqui
 
 REMOVER =["about_p2", "chip_arena5"]  # texto dos nomes em hebraico: saiu do site em 27/11
 
