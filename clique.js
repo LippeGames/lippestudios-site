@@ -1,6 +1,6 @@
 // Conta quantas vezes cada botão de loja é apertado (painel.lippestudios.com). Sem cookies.
 // Botão novo: pôr data-clique="jogo:loja" no link. Lojas: play, appstore, steam, epic.
-// Também conta quem chega de uma rede social: pelo link com ?de=tiktok ou pelo endereço de onde veio.
+// Também conta as visitas e, quando dá para saber, de qual rede social: pelo link com ?de=tiktok ou pelo endereço de onde veio.
 // O link vai direto para a loja; se a contagem falhar, a loja abre do mesmo jeito.
 (function () {
   var pagina = document.currentScript.getAttribute("data-pagina") || "home";
@@ -30,7 +30,7 @@
     dados.toque = navigator.maxTouchPoints || 0;
     try { navigator.sendBeacon(destino + rota, JSON.stringify(dados)); } catch (e) { /* bloqueador: segue sem contar */ }
   }
-  if (de) mandar("/v", { de: de });
+  if (de || pagina !== "milim") mandar("/v", { de: de }); // o convite do Milim abre a loja sozinho: não é visita
 
   function contar(a) {
     var c = (a.getAttribute("data-clique") || "").split(":");
